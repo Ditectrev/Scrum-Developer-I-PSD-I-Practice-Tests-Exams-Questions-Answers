@@ -70,7 +70,7 @@ Yes, we have a little commission from these links. Therefore, by using these lin
 4. Questions are similar to the actual exam, without duplications (like in other courses ;-)).
 5. The Practice Tests Exams simulate the actual exam's content, timing, and percentage required to pass the exam.
 6. This course is **not** a Scrum Developer I (PSD I) Exam Dump. Some people use brain dumps or exam dumps, but that's absurd, which we don't practice.
-7. 305 **unique** questions.
+7. 392 **unique** questions.
 
 ## ☝️ Course Updates
 
@@ -133,6 +133,11 @@ Yes, we have a little commission from these links. Therefore, by using these lin
 **[v1.6.1](../../releases/tag/v1.6.1): September 27, 2025.**
 
 - Fix literally 1 question with a wrong answer.
+
+**[v1.7.0](../../releases/tag/v1.7.0): December 6, 2026.**
+
+- Review all questions against the 2020 Scrum Guide: correct 115 questions (wrong or outdated answers, unclear wording, grammar and typos), with explanations where an answer changed.
+- Add 87 new questions, each with an explanation.
 
 ## 🙋‍♀️ & 🙋‍♂️ Contribution
 
