@@ -212,15 +212,15 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 | 46  | [Which of the following are DevOps Practices?](#which-of-the-following-are-devops-practices)   |
 | 47  | [While practicing Test Driven Development, what is done after the test fails?](#while-practicing-test-driven-development-what-is-done-after-the-test-fails)   |
 | 48  | [What tactic should a Scrum Master use to divide a group of 100 people into multiple Scrum Teams?](#what-tactic-should-a-scrum-master-use-to-divide-a-group-of-100-people-into-multiple-scrum-teams)   |
-| 49  | [Developers are blocked by an impediment in the middle of the Sprint. The impediment is outside the Developer's control. What should they do?](#developers-are-blocked-by-an-impediment-in-the-middle-of-the-sprint-the-impediment-is-outside-the-developers-control-what-should-they-do)   |
+| 49  | [Developers are blocked by an impediment in the middle of the Sprint. The impediment is outside the Developers' control. What should they do?](#developers-are-blocked-by-an-impediment-in-the-middle-of-the-sprint-the-impediment-is-outside-the-developers-control-what-should-they-do) |
 | 50  | [What is an Integration Test?](#what-is-an-integration-test)   |
 | 51  | [Which of the following describes the focus of the first way of DevOps?](#which-of-the-following-describes-the-focus-of-the-first-way-of-devops)   |
 | 52  | [Which of the following is true about the Definition of Done?](#which-of-the-following-is-true-about-the-definition-of-done)   |
 | 53  | [At Sprint Planning, the Scrum Team has NO clear standard to meet for releasable Software. What should the Scrum Team do?](#at-sprint-planning-the-scrum-team-has-no-clear-standard-to-meet-for-releasable-software-what-should-the-scrum-team-do)   |
 | 54  | [Based on "Sprint 7 Burndown Chart" would you do anything different in Sprint 8?](#based-on-sprint-7-burndown-chart-would-you-do-anything-different-in-sprint-8)   |
-| 55  | [True or False: Database design must be complete before coding starts to ensure a solid foundation?](#true-or-false-database-design-must-be-complete-before-coding-starts-to-ensure-a-solid-foundation)   |
+| 55  | [True or False: Database design must be complete before coding starts to ensure a solid foundation.](#true-or-false-database-design-must-be-complete-before-coding-starts-to-ensure-a-solid-foundation) |
 | 56  | [The Daily Scrum event happens every day. What would be three concerns if the frequency were to be lowered to every two to three days?](#the-daily-scrum-event-happens-every-day-what-would-be-three-concerns-if-the-frequency-were-to-be-lowered-to-every-two-to-three-days)   |
-| 57  | [Which of the following are required by Scrum? (choose all of those who apply)](#which-of-the-following-are-required-by-scrum-choose-all-of-those-who-apply)   |
+| 57  | [Which of the following are required by Scrum? (choose all that apply)](#which-of-the-following-are-required-by-scrum-choose-all-that-apply) |
 | 58  | [Who is responsible for creation of the Definition of Done?](#who-is-responsible-for-creation-of-the-definition-of-done)   |
 | 59  | [Pair Programming is implemented by?](#pair-programming-is-implemented-by)   |
 | 60  | [Which of the following best describes Emergent Architecture?](#which-of-the-following-best-describes-emergent-architecture)   |
@@ -233,23 +233,23 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 | 67  | [Which is LEAST useful when measuring Code Maintainability?](#which-is-least-useful-when-measuring-code-maintainability)   |
 | 68  | [Which two criteria are useful in deciding if something should be documented every Sprint? (choose best two answers)](#which-two-criteria-are-useful-in-deciding-if-something-should-be-documented-every-sprint-choose-best-two-answers)   |
 | 69  | [What factor should be considered when establishing the Sprint length?](#what-factor-should-be-considered-when-establishing-the-sprint-length)   |
-| 70  | [What are some disadvantages of Code Coverages as a measurement for how well a system or Product is tested? (choose best three answers)](#what-are-some-disadvantages-of-code-coverages-as-a-measurement-for-how-well-a-system-or-product-is-tested-choose-best-three-answers)   |
+| 70  | [What are some disadvantages of Code Coverage as a measurement for how well a system or Product is tested? (choose best three answers)](#what-are-some-disadvantages-of-code-coverage-as-a-measurement-for-how-well-a-system-or-product-is-tested-choose-best-three-answers) |
 | 71  | [Which of the following are quality goals in Application Architecture? (choose best two answers)](#which-of-the-following-are-quality-goals-in-application-architecture-choose-best-two-answers)   |
-| 72  | [True or False: Stakeholders can be included in Product Backlog Refinement?](#true-or-false-stakeholders-can-be-included-in-product-backlog-refinement)   |
-| 73  | [What are two good ways for the Developers to make a non-functional requirements visible?](#what-are-two-good-ways-for-the-developers-to-make-a-non-functional-requirements-visible)   |
+| 72  | [True or False: Stakeholders can be included in Product Backlog Refinement.](#true-or-false-stakeholders-can-be-included-in-product-backlog-refinement) |
+| 73  | [What are two good ways for the Developers to make non-functional requirements visible?](#what-are-two-good-ways-for-the-developers-to-make-non-functional-requirements-visible) |
 | 74  | [What activities would a Product Owner typically undertake in the phase between the end of the current Sprint and the start of the next Sprint? (choose the best answer)](#what-activities-would-a-product-owner-typically-undertake-in-the-phase-between-the-end-of-the-current-sprint-and-the-start-of-the-next-sprint-choose-the-best-answer)   |
 | 75  | [You are the Scrum Master on a newly formed Scrum Team. Which two of the following activities would probably help the team in starting up? (choose the best two answers)](#you-are-the-scrum-master-on-a-newly-formed-scrum-team-which-two-of-the-following-activities-would-probably-help-the-team-in-starting-upchoose-the-best-two-answers)   |
 | 76  | [Which best describes the Product Backlog? (choose the best answer)](#which-best-describes-the-product-backlogchoose-the-best-answer)   |
-| 77  | [What are two responsibilities of Testers in the Developers? (choose the best two answers)](#what-are-two-responsibilities-of-testers-in-the-developers-choose-the-best-two-answers)   |
+| 77  | [What are two responsibilities of Testers among the Developers? (choose the best two answers)](#what-are-two-responsibilities-of-testers-among-the-developers-choose-the-best-two-answers) |
 | 78  | [How do you know that the Developers are cross-functional? (choose the best answer)](#how-do-you-know-that-the-developers-are-cross-functionalchoose-the-best-answer)   |
 | 79  | [For the purpose of transparency, when does Scrum say a new Increment of working Software must be available? (choose the best answer)](#for-the-purpose-of-transparency-when-does-scrum-say-a-new-increment-of-working-software-must-be-available-choose-the-best-answer)   |
 | 80  | [Which three behaviors demonstrate that a team is self-managing? (choose the best three answers)](#which-three-behaviors-demonstrate-that-a-team-is-self-managing-choose-the-best-three-answers)   |
 | 81  | [What is the purpose of a Sprint Review? (choose the best answer)](#what-is-the-purpose-of-a-sprint-review-choose-the-best-answer)   |
 | 82  | [True or False: The Product Owner makes sure the team selects enough from the Product Backlog for a Sprint to satisfy the Stakeholders.](#true-or-falsethe-product-owner-makes-sure-the-team-selects-enough-from-the-product-backlogfor-a-sprint-to-satisfy-the-stakeholders)   |
 | 83  | [Which statement best describes the Sprint Backlog as outcome of the Sprint Planning? (choose the best answer)](#which-statement-best-describes-the-sprint-backlog-as-outcome-of-the-sprint-planningchoose-the-best-answer)   |
-| 84  | [The Developers selects a set of Product Backlog Items for a Sprint Backlog with the intent to get the selected items "Done" by the end of the Sprint. Which three phrases best describe the purpose of a Definition of Done? (choose the best three answers)](#the-developers-selects-a-set-of-product-backlog-items-for-a-sprint-backlog-with-the-intent-toget-the-selected-items-done-by-the-end-of-the-sprint-which-three-phrases-best-describe-thepurpose-of-a-definition-of-done-choose-the-best-three-answers)   |
+| 84  | [The Developers select a set of Product Backlog Items for a Sprint Backlog with the intent to get the selected items "Done" by the end of the Sprint. Which three phrases best describe the purpose of a Definition of Done? (choose the best three answers)](#the-developers-select-a-set-of-product-backlog-items-for-a-sprint-backlog-with-the-intent-to-get-the-selected-items-done-by-the-end-of-the-sprint-which-three-phrases-best-describe-the-purpose-of-a-definition-of-done-choose-the-best-three-answers) |
 | 85  | [Which output from Sprint Planning provides the Developers with a target and overarching direction for the Sprint? (choose the best answer)](#which-output-from-sprint-planning-provides-the-developers-with-a-target-and-overarching-direction-for-the-sprint-choose-the-best-answer)   |
-| 86  | [The Product Owner determines how many Product Backlog Items the Developers selects for a Sprint. (choose the best answer)](#the-product-owner-determines-how-many-product-backlog-items-the-developers-selectsfor-a-sprint-choose-the-best-answer)   |
+| 86  | [The Product Owner determines how many Product Backlog Items the Developers select for a Sprint. (choose the best answer)](#the-product-owner-determines-how-many-product-backlog-items-the-developers-select-for-a-sprint-choose-the-best-answer) |
 | 87  | [Who owns the Sprint Backlog? (choose the best answer)](#who-owns-the-sprint-backlog-choose-the-best-answer)   |
 | 88  | [When is implementation of a Product Backlog Item considered complete? (choose the best answer)](#when-is-implementation-of-a-product-backlog-item-considered-complete-choose-the-best-answer)   |
 | 89  | [Which two of the following are true about the Scrum Master role? (choose the best two answers)](#which-two-of-the-following-are-true-about-the-scrum-master-role-choose-the-best-two-answers)   |
@@ -257,11 +257,11 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 | 91  | [True or False: Multiple Scrum Teams working on the same project must have the same Sprint start date.](#true-or-falsemultiple-scrum-teams-working-on-the-same-project-must-have-the-same-sprint-start-date)   |
 | 92  | [When is it most appropriate for a Scrum Team to change the Definition of Done? (choose the best answer)](#when-is-it-most-appropriate-for-a-scrum-team-to-change-the-definition-of-done-choose-the-best-answer)   |
 | 93  | [The Product Owner is not collaborating with the Developers during the Sprint. What are two valuable actions for a Scrum Master to take? (choose the best two answers)](#the-product-owner-is-not-collaborating-with-the-developers-during-the-sprint-what-aretwo-valuable-actions-for-a-scrum-master-to-take-choose-the-best-two-answers)   |
-| 94  | [A Scrum Master is working with the Developers that has members in different physical locations. The Developers meets in a variety of meeting rooms and has much to do logistically (for example, set up conference calls) before the Daily Scrum. What action should the Scrum Master take? (choose the best answer)](#a-scrum-master-is-working-with-the-developers-that-has-members-in-different-physical-locations-the-developers-meets-in-a-variety-of-meeting-rooms-and-has-much-to-dologistically-for-example-set-up-conference-calls-before-the-daily-scrum-what-action-should-thescrum-master-take-choose-the-best-answer)   |
-| 95  | [Five new Scrum Teams have been created to build one Product. A few of the Developers on one of the Developers ask the Scrum Master how to coordinate their work with the other teams. What should the Scrum Master do?](#five-new-scrum-teams-have-been-created-to-build-one-product-a-few-of-the-developers-on-one-ofthe-developers-ask-the-scrum-master-how-to-coordinate-their-work-with-the-other-teamswhat-should-the-scrum-master-do)   |
+| 94  | [A Scrum Master is working with Developers who are in different physical locations. The Developers meet in a variety of meeting rooms and have much to do logistically (for example, set up conference calls) before the Daily Scrum. What action should the Scrum Master take? (choose the best answer)](#a-scrum-master-is-working-with-developers-who-are-in-different-physical-locations-the-developers-meet-in-a-variety-of-meeting-rooms-and-have-much-to-do-logistically-for-example-set-up-conference-calls-before-the-daily-scrum-what-action-should-the-scrum-master-take-choose-the-best-answer) |
+| 95  | [Five new Scrum Teams have been created to build one Product. A few of the Developers on one of the teams ask the Scrum Master how to coordinate their work with the other teams. What should the Scrum Master do?](#five-new-scrum-teams-have-been-created-to-build-one-product-a-few-of-the-developers-on-one-of-the-teams-ask-the-scrum-master-how-to-coordinate-their-work-with-the-other-teams-what-should-the-scrum-master-do) |
 | 96  | [True or False: Scrum is a methodology that tells in detail how to build Software incrementally.](#true-or-falsescrum-is-a-methodology-that-tells-in-detail-how-to-build-software-incrementally)   |
-| 97  | [In the Sprint Planning meeting, the Product Owner and the Developers were unable to reach a clear understanding about the highest order Product Backlog Items. Because of this, the Developers couldn't figure out how many Product Backlog Items it could forecast for the upcoming Sprint. They were able to agree on a Sprint Goal, however. Which of the following two actions should the Scrum Master support? (choose the best two answers)](#in-the-sprint-planning-meeting-the-product-owner-and-the-developers-were-unable-to-reach-a-clear-understanding-about-the-highest-order-product-backlog-items-because-of-this-the-developers-couldnt-figure-out-how-many-product-backlog-items-it-could-forecast-for-the-upcoming-sprint-they-were-able-to-agree-on-a-sprint-goal-however-which-of-the-following-two-actions-should-the-scrum-master-supportchoose-the-best-two-answers)   |
-| 98  | [A member of the Developers takes the Scrum Master aside to express his concerns about data security issues. What should the Scrum Master do? (choose the best answer)](#a-member-of-the-developers-takes-the-scrum-master-aside-to-express-his-concerns-aboutdata-security-issues-what-should-the-scrum-master-do-choose-the-best-answer)   |
+| 97  | [In the Sprint Planning meeting, the Product Owner and the Developers were unable to reach a clear understanding about the highest order Product Backlog Items. Because of this, the Developers couldn't figure out how many Product Backlog Items they could forecast for the upcoming Sprint. They were able to agree on a Sprint Goal, however. Which of the following two actions should the Scrum Master support? (choose the best two answers)](#in-the-sprint-planning-meeting-the-product-owner-and-the-developers-were-unable-to-reach-a-clear-understanding-about-the-highest-order-product-backlog-items-because-of-this-the-developers-couldnt-figure-out-how-many-product-backlog-items-they-could-forecast-for-the-upcoming-sprint-they-were-able-to-agree-on-a-sprint-goal-however-which-of-the-following-two-actions-should-the-scrum-master-supportchoose-the-best-two-answers) |
+| 98  | [A member of the Developers takes the Scrum Master aside to express their concerns about data security issues. What should the Scrum Master do? (choose the best answer)](#a-member-of-the-developers-takes-the-scrum-master-aside-to-express-their-concerns-aboutdata-security-issues-what-should-the-scrum-master-do-choose-the-best-answer) |
 | 99  | [What are two ways that architecture and infrastructure are handled in Scrum? (choose the best two answers)](#what-are-two-ways-that-architecture-and-infrastructure-are-handled-in-scrum-choose-the-best-two-answers)   |
 | 100 | [What are three ways Scrum promotes self-management? (choose three)](#what-are-three-ways-scrum-promotes-self-management-choose-three) |
 | 101 | [True or False: Cross-functional teams are optimized to work on one technical layer of a system only (e.g. GUI, database, middle tier, interfaces).](#true-or-false-cross-functional-teams-are-optimized-to-work-on-one-technical-layer-of-a-system-only-eg-gui-database-middle-tier-interfaces) |
@@ -310,14 +310,14 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 | 144 | [What is the recommended size for a Scrum Team? (choose the best answer)](#what-is-the-recommended-size-for-a-scrum-team-choose-the-best-answer) |
 | 145 | [Which statement best describes a Product Owner's responsibility? (choose the best answer)](#which-statement-best-describes-a-product-owners-responsibility-choose-the-best-answer) |
 | 146 | [True or False: 100% Code Coverage of tests guarantees bug-free Software.](#true-or-false-100-code-coverage-of-tests-guarantees-bug-free-software) |
-| 147 | [Who is responsible for monitoring the progress of work during a Sprint? Pick 1](#who-is-responsible-for-monitoring-the-progress-of-work-during-a-sprint-pick-1) |
+| 147 | [Who is responsible for monitoring the progress of work during a Sprint? (choose the best answer)](#who-is-responsible-for-monitoring-the-progress-of-work-during-a-sprint-choose-the-best-answer) |
 | 148 | [Who can tell the Developers what to work on?](#who-can-tell-the-developers-what-to-work-on) |
-| 149 | [Who can do the work to ensure the Product Backlog is refined to a state that it is useful? Pick 2](#who-can-do-the-work-to-ensure-the-product-backlog-is-refined-to-a-state-that-it-is-useful-pick-2) |
+| 149 | [Who can do the work to ensure the Product Backlog is refined to a state that it is useful? (choose two)](#who-can-do-the-work-to-ensure-the-product-backlog-is-refined-to-a-state-that-it-is-useful-choose-two) |
 | 150 | [SCRUM stands for:](#scrum-stands-for) |
 | 151 | [Who manages the Sprint Backlog?](#who-manages-the-sprint-backlog) |
-| 152 | [Which statement best describes a cross-functional team? Pick 1](#which-statement-best-describes-a-cross-functional-team-pick-1) |
-| 153 | [Bugs discovered out of Sprint should be:](#bugs-discovered-out-of-sprint-should-be) |
-| 154 | [When could a release to Production occur if a Scrum Team produced a Done increment multiple times each day? (select all that apply)](#when-could-a-release-to-production-occur-if-a-scrum-team-produced-a-done-increment-multiple-times-each-day-select-all-that-apply) |
+| 152 | [Which statement best describes a cross-functional team? (choose the best answer)](#which-statement-best-describes-a-cross-functional-team-choose-the-best-answer) |
+| 153 | [Bugs discovered outside the Sprint should be:](#bugs-discovered-outside-the-sprint-should-be) |
+| 154 | [When could a release to Production occur if a Scrum Team produced a Done Increment multiple times each day? (select all that apply)](#when-could-a-release-to-production-occur-if-a-scrum-team-produced-a-done-increment-multiple-times-each-day-select-all-that-apply) |
 | 155 | [True or False: The Definition of Done is a mandatory part of Scrum.](#true-or-false-the-definition-of-done-is-a-mandatory-part-of-scrum) |
 | 156 | [Who may be best positioned to decide who will be the Scrum Master for a new Scrum Team?](#who-may-be-best-positioned-to-decide-who-will-be-the-scrum-master-for-a-new-scrum-team) |
 | 157 | [True or False: A Scrum Team must be 10 or fewer people.](#true-or-false-a-scrum-team-must-be-10-or-fewer-people) |
@@ -328,86 +328,86 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 | 162 | [What is Test Driven Development?](#what-is-test-driven-development) |
 | 163 | [True or False: Tasks in a Sprint Backlog must be estimated in days/hours.](#true-or-false-tasks-in-a-sprint-backlog-must-be-estimated-in-dayshours) |
 | 164 | [Who is responsible for testing in Scrum?](#who-is-responsible-for-testing-in-scrum) |
-| 165 | [Bugs discovered in Sprint should be:](#bugs-discovered-in-sprint-should-be) |
+| 165 | [Bugs discovered during the Sprint should be:](#bugs-discovered-during-the-sprint-should-be) |
 | 166 | [True or False: YAGNI states that most systems work best if they are kept simple rather than made complicated.](#true-or-false-yagni-states-that-most-systems-work-best-if-they-are-kept-simple-rather-than-made-complicated) |
-| 167 | [Which one is a Scrum Value? (pick all that apply)](#which-one-is-a-scrum-value-pick-all-that-apply) |
-| 168 | [What is NOT the name of the original program in source control from which branches are taken?](#what-is-not-the-name-of-the-original-program-in-source-control-from-which-branches-are-taken) |
-| 169 | [What is the Static Analysis?](#what-is-the-static-analysis) |
-| 170 | [Which one is true about Black-box testing? (pick all that apply)](#which-one-is-true-about-black-box-testing-pick-all-that-apply) |
-| 171 | [Which expression is NOT used for KISS principle?](#which-expression-is-not-used-for-kiss-principle) |
-| 172 | [What shapes can be an Architecture Spike? (pick all that apply)](#what-shapes-can-be-an-architecture-spike-pick-all-that-apply) |
+| 167 | [Which are Scrum Values? (select all that apply)](#which-are-scrum-values-select-all-that-apply) |
+| 168 | [What is NOT a name for the main line of code in source control from which branches are taken?](#what-is-not-a-name-for-the-main-line-of-code-in-source-control-from-which-branches-are-taken) |
+| 169 | [What is Static Analysis?](#what-is-static-analysis) |
+| 170 | [Which statements are true about Black-box testing? (select all that apply)](#which-statements-are-true-about-black-box-testing-select-all-that-apply) |
+| 171 | [Which expression is NOT used for the KISS principle?](#which-expression-is-not-used-for-the-kiss-principle) |
+| 172 | [What shapes can an Architecture Spike take? (select all that apply)](#what-shapes-can-an-architecture-spike-take-select-all-that-apply) |
 | 173 | [What does cross-functionality mean in a Scrum Team?](#what-does-cross-functionality-mean-in-a-scrum-team) |
-| 174 | [What is the proper reaction of the Developers in the middle of the Sprint when they found they have over committed?](#what-is-the-proper-reaction-of-the-developers-in-the-middle-of-the-sprint-when-they-found-they-have-over-committed) |
+| 174 | [What is the proper reaction of the Developers in the middle of the Sprint when they find they have overcommitted?](#what-is-the-proper-reaction-of-the-developers-in-the-middle-of-the-sprint-when-they-find-they-have-overcommitted) |
 | 175 | [What is the Sprint Planning time-box for two-week Sprints?](#what-is-the-sprint-planning-time-box-for-two-week-sprints) |
-| 176 | [Which one is true?](#which-one-is-true) |
-| 177 | [True or False: Through Depth of Inheritance metric, a low number for depth implies less complexity but also the possibility of less code reuse through inheritance.](#true-or-false-through-depth-of-inheritance-metric-a-low-number-for-depth-implies-less-complexity-but-also-the-possibility-of-less-code-reuse-through-inheritance) |
+| 176 | [Which statement about assigning work in the Sprint Backlog is true?](#which-statement-about-assigning-work-in-the-sprint-backlog-is-true) |
+| 177 | [True or False: In the Depth of Inheritance metric, a low number implies less complexity but also the possibility of less code reuse through inheritance.](#true-or-false-in-the-depth-of-inheritance-metric-a-low-number-implies-less-complexity-but-also-the-possibility-of-less-code-reuse-through-inheritance) |
 | 178 | [Who is responsible for writing tests in a Scrum Team?](#who-is-responsible-for-writing-tests-in-a-scrum-team) |
 | 179 | [Who are the participants of the Daily Scrum?](#who-are-the-participants-of-the-daily-scrum) |
-| 180 | [Which concept has interactive attribute?](#which-concept-has-interactive-attribute) |
+| 180 | [Which of the following is interactive?](#which-of-the-following-is-interactive) |
 | 181 | [Who is responsible for the documentation?](#who-is-responsible-for-the-documentation) |
 | 182 | [True or False: Afferent Coupling measures the number of classes on which a given class depends.](#true-or-false-afferent-coupling-measures-the-number-of-classes-on-which-a-given-class-depends) |
-| 183 | [Which concerns are most important in the scaled Scrum? Pick 2](#which-concerns-are-most-important-in-the-scaled-scrum-pick-2) |
+| 183 | [Which concerns are most important in scaled Scrum? (choose two)](#which-concerns-are-most-important-in-scaled-scrum-choose-two) |
 | 184 | [Who makes the decision for the architecture in a Scrum Team?](#who-makes-the-decision-for-the-architecture-in-a-scrum-team) |
-| 185 | [How much time does the Product Owner should consume for the Product Backlog Refinement?](#how-much-time-does-the-product-owner-should-consume-for-the-product-backlog-refinement) |
-| 186 | [Which one is a Scrum Team role? (pick all that apply)](#which-one-is-a-scrum-team-role-pick-all-that-apply) |
+| 185 | [How much time should the Product Owner spend on Product Backlog Refinement?](#how-much-time-should-the-product-owner-spend-on-product-backlog-refinement) |
+| 186 | [Who is part of the Scrum Team? (select all that apply)](#who-is-part-of-the-scrum-team-select-all-that-apply) |
 | 187 | [Which one is NOT a Test Double?](#which-one-is-not-a-test-double) |
 | 188 | [Which is true about Refactoring?](#which-is-true-about-refactoring) |
-| 189 | [When the Product Owner can see the Developers work?](#when-the-product-owner-can-see-the-developers-work) |
+| 189 | [When can the Product Owner see the Developers' work?](#when-can-the-product-owner-see-the-developers-work) |
 | 190 | [What are the most important things for increasing transparency?](#what-are-the-most-important-things-for-increasing-transparency) |
-| 191 | [What is the ATDD?](#what-is-the-atdd) |
-| 192 | [In Software Development, which acronym is NOT true?](#in-software-development-which-acronym-is-not-true) |
-| 193 | [Where does Smoke testing originate from?](#where-does-smoke-testing-originate-from) |
-| 194 | [What is the goal of the Continuous Integration?](#what-is-the-goal-of-the-continuous-integration) |
-| 195 | [What kind of activity can be done in the Product Backlog Refinement?](#what-kind-of-activity-can-be-done-in-the-product-backlog-refinement) |
+| 191 | [What is ATDD?](#what-is-atdd) |
+| 192 | [In Software Development, which acronym is expanded incorrectly?](#in-software-development-which-acronym-is-expanded-incorrectly) |
+| 193 | [Where does the term Smoke Testing come from?](#where-does-the-term-smoke-testing-come-from) |
+| 194 | [What is the goal of Continuous Integration?](#what-is-the-goal-of-continuous-integration) |
+| 195 | [What kind of activities can be done during Product Backlog Refinement?](#what-kind-of-activities-can-be-done-during-product-backlog-refinement) |
 | 196 | [What is the recommended size of the Scrum Team?](#what-is-the-recommended-size-of-the-scrum-team) |
 | 197 | [What are the duties of the Developers in a Scrum Team?](#what-are-the-duties-of-the-developers-in-a-scrum-team) |
-| 198 | [Which one is true about the scaled Scrum? Pick 2](#which-one-is-true-about-the-scaled-scrum-pick-2) |
+| 198 | [Which two statements about scaled Scrum are true? (choose two)](#which-two-statements-about-scaled-scrum-are-true-choose-two) |
 | 199 | [Which factors should be considered to determine the Sprint length? (pick all that apply)](#which-factors-should-be-considered-to-determine-the-sprint-length-pick-all-that-apply) |
 | 200 | [True or False: One of the outcomes of using TDD is creating an automated Regression Test suite.](#true-or-false-one-of-the-outcomes-of-using-tdd-is-creating-an-automated-regression-test-suite) |
 | 201 | [Which work can be done between two Sprints?](#which-work-can-be-done-between-two-sprints) |
-| 202 | [How often does the Sprint Planning should be conducted?](#how-often-does-the-sprint-planning-should-be-conducted) |
-| 203 | [True or False: Creating a done and potentially releasable Increment is the purpose of each Sprint.](#true-or-false-creating-a-done-and-potentially-releasable-increment-is-the-purpose-of-each-sprint) |
+| 202 | [How often should Sprint Planning be held?](#how-often-should-sprint-planning-be-held) |
+| 203 | [True or False: Creating a Done and potentially releasable Increment is the purpose of each Sprint.](#true-or-false-creating-a-done-and-potentially-releasable-increment-is-the-purpose-of-each-sprint) |
 | 204 | [Which is NOT true about Lines of Code metric?](#which-is-not-true-about-lines-of-code-metric) |
 | 205 | [What does Code Coverage mean?](#what-does-code-coverage-mean) |
-| 206 | [Who are responsible for monitoring the progress over the Project and Sprint?](#who-are-responsible-for-monitoring-the-progress-over-the-project-and-sprint) |
-| 207 | [Which is true about Strategic Debt in Technical Debt context?](#which-is-true-about-strategic-debt-in-technical-debt-context) |
-| 208 | [Which one is a code metric? (pick all that apply)](#which-one-is-a-code-metric-pick-all-that-apply) |
-| 209 | [What are the outputs of the Sprint Planning?](#what-are-the-outputs-of-the-sprint-planning) |
-| 210 | [True or False: Dependency Inversion principle implies that entities must depend on abstractions not on concretions.](#true-or-false-dependency-inversion-principle-implies-that-entities-must-depend-on-abstractions-not-on-concretions) |
-| 211 | [What will happen for the undone Sprint Backlog Items at the end of the Sprint?](#what-will-happen-for-the-undone-sprint-backlog-items-at-the-end-of-the-sprint) |
-| 212 | [What the Developers should do when the CEO assign them an unplanned work in the middle of the Sprint?](#what-the-developers-should-do-when-the-ceo-assign-them-an-unplanned-work-in-the-middle-of-the-sprint) |
-| 213 | [When the Developers can change their practices, tools or techniques?](#when-the-developers-can-change-their-practices-tools-or-techniques) |
-| 214 | [How many Definition of Done should be used in scaled Scrum?](#how-many-definition-of-done-should-be-used-in-scaled-scrum) |
-| 215 | [Which two of the followings are synonyms of TDD?](#which-two-of-the-followings-are-synonyms-of-tdd) |
-| 216 | [When tests should be added in the development process?](#when-tests-should-be-added-in-the-development-process) |
+| 206 | [Who monitors progress toward the Product Goal, and who monitors progress within the Sprint?](#who-monitors-progress-toward-the-product-goal-and-who-monitors-progress-within-the-sprint) |
+| 207 | [Which is true about Strategic Debt in the context of Technical Debt?](#which-is-true-about-strategic-debt-in-the-context-of-technical-debt) |
+| 208 | [Which are code metrics? (select all that apply)](#which-are-code-metrics-select-all-that-apply) |
+| 209 | [What are the outputs of Sprint Planning?](#what-are-the-outputs-of-sprint-planning) |
+| 210 | [True or False: The Dependency Inversion Principle states that entities must depend on abstractions, not on concretions.](#true-or-false-the-dependency-inversion-principle-states-that-entities-must-depend-on-abstractions-not-on-concretions) |
+| 211 | [What happens to undone Sprint Backlog items at the end of the Sprint?](#what-happens-to-undone-sprint-backlog-items-at-the-end-of-the-sprint) |
+| 212 | [What should the Developers do when the CEO assigns them unplanned work in the middle of the Sprint?](#what-should-the-developers-do-when-the-ceo-assigns-them-unplanned-work-in-the-middle-of-the-sprint) |
+| 213 | [When can the Developers change their practices, tools or techniques?](#when-can-the-developers-change-their-practices-tools-or-techniques) |
+| 214 | [How many Definitions of Done should be used in scaled Scrum?](#how-many-definitions-of-done-should-be-used-in-scaled-scrum) |
+| 215 | [Which two of the following are synonyms of TDD?](#which-two-of-the-following-are-synonyms-of-tdd) |
+| 216 | [When should tests be added in the development process?](#when-should-tests-be-added-in-the-development-process) |
 | 217 | [Which language is usually used in BDD?](#which-language-is-usually-used-in-bdd) |
-| 218 | [Which of the followings are characteristics of a good bug report? (pick all that apply)](#which-of-the-followings-are-characteristics-of-a-good-bug-report-pick-all-that-apply) |
+| 218 | [Which of the following are characteristics of a good bug report? (select all that apply)](#which-of-the-following-are-characteristics-of-a-good-bug-report-select-all-that-apply) |
 | 219 | [Who creates the Sprint Backlog?](#who-creates-the-sprint-backlog) |
 | 220 | [When is a feature done?](#when-is-a-feature-done) |
-| 221 | [True or False: The Developers have immediately resolved a bug, which is found in the current Sprint and belongs to an Increment that has already been delivered to the market. Is it a proper behavior?](#true-or-false-the-developers-have-immediately-resolved-a-bug-which-is-found-in-the-current-sprint-and-belongs-to-an-increment-that-has-already-been-delivered-to-the-market-is-it-a-proper-behavior) |
-| 222 | [Why mock objects are used in Unit Tests? Pick 3](#why-mock-objects-are-used-in-unit-tests-pick-3) |
-| 223 | [What is the usual comparison of Product Backlog Items average size in the Product Backlog and Sprint Backlog?](#what-is-the-usual-comparison-of-product-backlog-items-average-size-in-the-product-backlog-and-sprint-backlog) |
+| 221 | [True or False: The Developers immediately fixed a bug that was found in the current Sprint but belongs to an Increment already delivered to the market. Is this proper behavior?](#true-or-false-the-developers-immediately-fixed-a-bug-that-was-found-in-the-current-sprint-but-belongs-to-an-increment-already-delivered-to-the-market-is-this-proper-behavior) |
+| 222 | [Why are mock objects used in Unit Tests? (choose three)](#why-are-mock-objects-used-in-unit-tests-choose-three) |
+| 223 | [How does the average size of Product Backlog Items in the Product Backlog usually compare with those in the Sprint Backlog?](#how-does-the-average-size-of-product-backlog-items-in-the-product-backlog-usually-compare-with-those-in-the-sprint-backlog) |
 | 224 | [Which is NOT true about Efferent Coupling?](#which-is-not-true-about-efferent-coupling) |
 | 225 | [What is the instability index metric calculation formula? (Ca: Afferent Coupling, Ce: Efferent Coupling)](#what-is-the-instability-index-metric-calculation-formula-ca-afferent-coupling-ce-efferent-coupling) |
 | 226 | [Which is true about the Sprint Backlog?](#which-is-true-about-the-sprint-backlog) |
-| 227 | [Which one is true about Definition of Done and Acceptance Criteria? (pick all that apply)](#which-one-is-true-about-definition-of-done-and-acceptance-criteria-pick-all-that-apply) |
-| 228 | [Which principle is included in SOLID? (pick all that apply)](#which-principle-is-included-in-solid-pick-all-that-apply) |
-| 229 | [True or False: In an impediment case, the Scrum Master can intervene to help the Developers to remove a member from the Developers.](#true-or-false-in-an-impediment-case-the-scrum-master-can-intervene-to-help-the-developers-to-remove-a-member-from-the-developers) |
-| 230 | [Which one is true about the Daily Scrum? Pick 3](#which-one-is-true-about-the-daily-scrum-pick-3) |
+| 227 | [Which statements about the Definition of Done and Acceptance Criteria are true? (select all that apply)](#which-statements-about-the-definition-of-done-and-acceptance-criteria-are-true-select-all-that-apply) |
+| 228 | [Which principles are part of SOLID? (select all that apply)](#which-principles-are-part-of-solid-select-all-that-apply) |
+| 229 | [True or False: If a Developer has become an impediment, the Scrum Master can help the Developers remove that person from the team.](#true-or-false-if-a-developer-has-become-an-impediment-the-scrum-master-can-help-the-developers-remove-that-person-from-the-team) |
+| 230 | [Which three statements about the Daily Scrum are true? (choose three)](#which-three-statements-about-the-daily-scrum-are-true-choose-three) |
 | 231 | [What are traits of a high performance Scrum Team? (pick all that apply)](#what-are-traits-of-a-high-performance-scrum-team-pick-all-that-apply) |
 | 232 | [Who knows best about how to create usable and releasable Increments?](#who-knows-best-about-how-to-create-usable-and-releasable-increments) |
-| 233 | [True or False: Interface Segregation principle implies that a client should never be forced to implement an interface that it doesn't use.](#true-or-false-interface-segregation-principle-implies-that-a-client-should-never-be-forced-to-implement-an-interface-that-it-doesnt-use) |
+| 233 | [True or False: The Interface Segregation Principle states that a client should never be forced to implement an interface that it doesn't use.](#true-or-false-the-interface-segregation-principle-states-that-a-client-should-never-be-forced-to-implement-an-interface-that-it-doesnt-use) |
 | 234 | [Who is responsible for the Product Backlog Items and tasks estimation in Scrum?](#who-is-responsible-for-the-product-backlog-items-and-tasks-estimation-in-scrum) |
 | 235 | [How do the Developers divide into multiple teams in scaled Scrum?](#how-do-the-developers-divide-into-multiple-teams-in-scaled-scrum) |
 | 236 | [What should the Developers do when there is no standard contract to create a releasable Product?](#what-should-the-developers-do-when-there-is-no-standard-contract-to-create-a-releasable-product) |
-| 237 | [True or False: Through the Sprint Review, the Scrum Team tries to hand-off the Increment to the Customer formally.](#true-or-false-through-the-sprint-review-the-scrum-team-tries-to-hand-off-the-increment-to-the-customer-formally) |
-| 238 | [Which Scrum Values are adhered by not building Product Backlog Items that have low business value? Pick 3](#which-scrum-values-are-adhered-by-not-building-product-backlog-items-that-have-low-business-value-pick-3) |
-| 239 | [Which one is true about Design Patterns?](#which-one-is-true-about-design-patterns) |
-| 240 | [Which Scrum events can use more time rather than their time-box if there are 9 Developers (the maximum Developers size) in the Team?](#which-scrum-events-can-use-more-time-rather-than-their-time-box-if-there-are-9-developers-the-maximum-developers-size-in-the-team) |
+| 237 | [True or False: Through the Sprint Review, the Scrum Team tries to hand off the Increment to the Customer formally.](#true-or-false-through-the-sprint-review-the-scrum-team-tries-to-hand-off-the-increment-to-the-customer-formally) |
+| 238 | [Which three Scrum Values does a team live by when it does not build Product Backlog Items that have low business value? (choose three)](#which-three-scrum-values-does-a-team-live-by-when-it-does-not-build-product-backlog-items-that-have-low-business-value-choose-three) |
+| 239 | [Which is true about Design Patterns?](#which-is-true-about-design-patterns) |
+| 240 | [Which Scrum events may exceed their timebox if the Scrum Team is large (for example, 10 people)?](#which-scrum-events-may-exceed-their-timebox-if-the-scrum-team-is-large-for-example-10-people) |
 | 241 | [Product Backlog Items are refined by:](#product-backlog-items-are-refined-by) |
 | 242 | [Select the desirable characteristics of a Unit Test. (choose the best four answers)](#select-the-desirable-characteristics-of-a-unit-test-choose-the-best-four-answers) |
 | 243 | [Should User Stories be part of the documentation generated by a Scrum project?](#should-user-stories-be-part-of-the-documentation-generated-by-a-scrum-project) |
-| 244 | [The Definition of Done describes the work that must be completed for every Product Backlog Item before it can be deemed releasable. What should the Developers do when, during the Sprint, it finds out that a problem outside of their control blocks them from doing all this work?](#the-definition-of-done-describes-the-work-that-must-be-completed-for-every-product-backlog-item-before-it-can-be-deemed-releasable-what-should-the-developers-do-when-during-the-sprint-it-finds-out-that-a-problem-outside-of-their-control-blocks-them-from-doing-all-this-work) |
+| 244 | [The Definition of Done describes the work that must be completed for every Product Backlog Item before it can be deemed releasable. What should the Developers do when, during the Sprint, they find out that a problem outside of their control blocks them from doing all this work?](#the-definition-of-done-describes-the-work-that-must-be-completed-for-every-product-backlog-item-before-it-can-be-deemed-releasable-what-should-the-developers-do-when-during-the-sprint-they-find-out-that-a-problem-outside-of-their-control-blocks-them-from-doing-all-this-work) |
 | 245 | [To refine Product Backlog Items, the following activities will occur implicitly or explicitly: (choose all that apply)](#to-refine-product-backlog-items-the-following-activities-will-occur-implicitly-or-explicitly-choose-all-that-apply) |
 | 246 | [True or False: Only technical writers can create documentation during a Sprint.](#true-or-false-only-technical-writers-can-create-documentation-during-a-sprint) |
 | 247 | [True or False: The Scrum Team should choose at least one high priority process improvement, identified during the Sprint Retrospective, and place it in the Product Backlog.](#true-or-false-the-scrum-team-should-choose-at-least-one-high-priority-process-improvement-identified-during-the-sprint-retrospective-and-place-it-in-the-product-backlog) |
@@ -434,7 +434,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 | 268 | [Which of the following are benefits of Continuous Integration? (choose the best two answers)](#which-of-the-following-are-benefits-of-continuous-integration-choose-the-best-two-answers) |
 | 269 | [Which of the following are NOT metrics of Code Quality? (choose all that apply)](#which-of-the-following-are-not-metrics-of-code-quality-choose-all-that-apply) |
 | 270 | [Which of the following best describes Continuous Integration?](#which-of-the-following-best-describes-continuous-integration) |
-| 271 | [Which of the following describe an Architecture Spike?](#which-of-the-following-describe-an-architecture-spike) |
+| 271 | [Which of the following describes an Architecture Spike?](#which-of-the-following-describes-an-architecture-spike) |
 | 272 | [Which statement describes how often the build should be executed?](#which-statement-describes-how-often-the-build-should-be-executed) |
 | 273 | [Which statement describes Test First Development (TFD)?](#which-statement-describes-test-first-development-tfd) |
 | 274 | [Which statements describe why automated builds are important? (choose the best three answers)](#which-statements-describe-why-automated-builds-are-important-choose-the-best-three-answers) |
@@ -443,7 +443,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 | 277 | [Who must be present at the Daily Scrum meeting?](#who-must-be-present-at-the-daily-scrum-meeting) |
 | 278 | [Who should be present during Product Backlog Refinement? (choose all that apply)](#who-should-be-present-during-product-backlog-refinement-choose-all-that-apply) |
 | 279 | [You are on a Scrum Team that is enhancing an existing Product. Which is the LEAST useful piece of documentation you want to have at your disposal?](#you-are-on-a-scrum-team-that-is-enhancing-an-existing-product-which-is-the-least-useful-piece-of-documentation-you-want-to-have-at-your-disposal) |
-| 280 | [True or False: Test Driven Development is a predictable way to develop working, well-organized code?](#true-or-false-test-driven-development-is-a-predictable-way-to-develop-working-well-organized-code) |
+| 280 | [True or False: Test Driven Development is a predictable way to develop working, well-organized code.](#true-or-false-test-driven-development-is-a-predictable-way-to-develop-working-well-organized-code) |
 | 281 | [The Scrum Team should have all the skills needed to: (choose the best answer)](#the-scrum-team-should-have-all-the-skills-needed-to-choose-the-best-answer) |
 | 282 | [Who determines when it is appropriate to update the Sprint Backlog during a Sprint? (choose the best answer)](#who-determines-when-it-is-appropriate-to-update-the-sprint-backlog-during-a-sprint-choose-the-best-answer) |
 | 283 | [What is the Scrum Master responsible for during the Sprint Retrospective? (choose the best answer)](#what-is-the-scrum-master-responsible-for-during-the-sprint-retrospective-choose-the-best-answer) |
@@ -458,7 +458,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 | 292 | [The Developers should have all the skills needed to: (choose the best answer)](#the-developers-should-have-all-the-skills-needed-to-choose-the-best-answer) |
 | 293 | [Which statement best describes Scrum? (choose the best answer)](#which-statement-best-describes-scrum-choose-the-best-answer) |
 | 294 | [The timebox for a Daily Scrum is? (choose the best answer)](#the-timebox-for-a-daily-scrum-is-choose-the-best-answer) |
-| 295 | [The Developers should not be interrupted during the Sprint and the Sprint Goal should remain intact. These are conditions that foster creativity, quality and productivity. Which one the following answers is FALSE?](#the-developers-should-not-be-interrupted-during-the-sprint-and-the-sprint-goal-should-remain-intact-these-are-conditions-that-foster-creativity-quality-and-productivity-which-one-the-following-answers-is-false) |
+| 295 | [The Developers should not be interrupted during the Sprint and the Sprint Goal should remain intact. These are conditions that foster creativity, quality and productivity. Which one of the following statements is FALSE?](#the-developers-should-not-be-interrupted-during-the-sprint-and-the-sprint-goal-should-remain-intact-these-are-conditions-that-foster-creativity-quality-and-productivity-which-one-of-the-following-statements-is-false) |
 | 296 | [The three pillars of empiricism are: (choose the best answer)](#the-three-pillars-of-empiricism-are-choose-the-best-answer) |
 | 297 | [What is the typical size for a Scrum Team? (choose the best answer)](#what-is-the-typical-size-for-a-scrum-team-choose-the-best-answer) |
 | 298 | [What is the function or purpose of Management in Scrum? (choose the best answer)](#what-is-the-function-or-purpose-of-management-in-scrum-choose-the-best-answer) |
@@ -468,7 +468,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 | 302 | [When should a Developer on a Scrum Team be replaced? (choose the best answer)](#when-should-a-developer-on-a-scrum-team-be-replaced-choose-the-best-answer) |
 | 303 | [Refactoring is: (choose the best answer)](#refactoring-is-choose-the-best-answer) |
 | 304 | [Developers include which role(s)? (select all that apply)](#developers-include-which-roles-select-all-that-apply) |
-| 305 | [True or False: The more code a Developer writes the better.](#true-or-false-the-more-code-a-developer-writes-the-better) |
+| 305 | [True or False: The more code a Developer writes, the better.](#true-or-false-the-more-code-a-developer-writes-the-better) |
 
 ### When can Product Backlog Refinement occur?
 
@@ -484,7 +484,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Reordering method parameters to improve readability.
 - [ ] Extracting interfaces.
 - [ ] Renaming things to be more logical.
-- [x] Changing external interfaces or APIS.
+- [x] Changing external interfaces or APIs.
 - [ ] Extracting methods.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -580,7 +580,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 - [ ] It is a great way for Testers to contribute early in the Sprint as they can start creating all the tests from the beginning on.
 - [ ] It makes Integration Tests obsolete and by doing so saves a lot of time.
-- [x] It helps break down complex problems into smaller ones that are much easier to be tackled.
+- [x] It helps break down complex problems into smaller ones that are much easier to tackle.
 - [ ] It increases collaboration between Developers as it requires Pair Programming.
 - [x] It might lead to better code as Refactoring is part of the TDD cycle.
 - [x] It helps to identify gaps in understanding the desired behavior.
@@ -715,7 +715,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Important, recurring non-functional requirements can be added to the Definition of Done.
 - [ ] Discuss them during a risk mitigation phase before development.
 - [x] Include them in the Product Backlog.
-- [x] Specific expectations can be used as Acceptance Criteria to specific Product Backlog Items.
+- [x] Specific expectations can be used as Acceptance Criteria for specific Product Backlog Items.
 - [ ] Before the release, they should be tested and validated in a hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -802,7 +802,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] They are addressed by a separate team who is responsible for compliance issues.
 - [x] They are addressed along with functional development of the Product.
 - [ ] They are discussed, determined, and documented before the actual feature development Sprints.
-- [x] They are added to the Product Backlog and addressed in early Sprints, while always requiring at least some business functionality. no matter how small.
+- [x] They are added to the Product Backlog and addressed in early Sprints, while always requiring at least some business functionality, no matter how small.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -877,7 +877,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] A proportional amount of time on analysis, design, development, and testing.
 - [ ] All development work and at least some testing.
 - [ ] As much as they can fit into the Sprint, with remaining work deferred to the next Sprint.
-- [x] As much as s required to meet the Scrum Team's Definition of Done.
+- [x] As much as is required to meet the Scrum Team's Definition of Done.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -929,11 +929,11 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Developers are blocked by an impediment in the middle of the Sprint. The impediment is outside the Developer's control. What should they do?
+### Developers are blocked by an impediment in the middle of the Sprint. The impediment is outside the Developers' control. What should they do?
 
 - [ ] Stop using Scrum until the impediment is resolved.
 - [ ] Complete the work that can be done and complete the remainder during the hardening Sprint.
-- [x] Immediately raise the issue to the Scrum Master.
+- [x] Immediately raise the issue with the Scrum Master.
 - [ ] Cancel the Sprint.
 - [ ] Drop the Product Backlog Items affected by the impediment from the Sprint Plan.
 
@@ -942,7 +942,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 ### What is an Integration Test?
 
 - [ ] A test of the user interface.
-- [ ] A test runs during a Continuous Integration build.
+- [ ] A test that runs during a Continuous Integration build.
 - [ ] A test of a single unit of functionality.
 - [x] A test of multiple units of functionality.
 
@@ -983,7 +983,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 - [ ] The Scrum Master adds additional Developers for Sprint 8.
 - [ ] The Developers carry over incomplete Sprint Backlog items from Sprint 7 to Sprint 8 and monitor the Sprint 8 burn-down chart. As soon as deviation from trends is detected, the Developers work with the Product Owner to negotiate remaining work.
-- [ ] There is nothing wrong The Developers will present all Product Backlog Items selected for Sprint 7 at the end of the Sprint.
+- [ ] There is nothing wrong. The Developers will present all Product Backlog Items selected for Sprint 7 at the end of the Sprint.
 - [x] The Developers may forecast less overall work in Sprint 8.
 - [ ] Stakeholders will encourage the Scrum Team to estimate better during the Sprint 8 Planning Meeting.
 - [x] The Developers put incomplete Product Backlog Items back into the Product Backlog for re-ordering.
@@ -991,7 +991,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: Database design must be complete before coding starts to ensure a solid foundation?
+### True or False: Database design must be complete before coding starts to ensure a solid foundation.
 
 - [ ] True.
 - [x] False.
@@ -1009,7 +1009,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which of the following are required by Scrum? (choose all of those who apply)
+### Which of the following are required by Scrum? (choose all that apply)
 
 - [ ] Release Burnup Chart.
 - [ ] Burndown Chart.
@@ -1042,7 +1042,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 ### Which of the following best describes Emergent Architecture?
 
 - [ ] Starting development of a Software Product requires a clear understanding of the underlying Software Architecture and Emergent Architecture describes the process of creating this initial architecture.
-- [ ] The Software Architecture emerges solely decisions the Developers make from a technical perspective.
+- [ ] The Software Architecture emerges solely from decisions the Developers make from a technical perspective.
 - [ ] In Scrum there is no Architecture-Role therefore architecture emerges naturally.
 - [x] The desire to make decisions easier to change in the future and find the best possible point in time to make decisions.
 - [ ] Enterprise Architects must be involved to create the foundation of each Software Product.
@@ -1063,7 +1063,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 - [x] Yes, because the changes you make are much smaller and it is easier to fix problems.
 - [ ] No, because each release means a risk to break something so releasing more frequently would increase the risk.
-- [ ] Yes, because frequent release encourage the Developers to automate the release process.
+- [ ] Yes, because frequent releases encourage the Developers to automate the release process.
 - [x] Yes, because you get earlier feedback and can learn faster.
 - [ ] No, the only way to tackle these risks is by extensive risk management.
 - [ ] No, because releasing needs extensive testing which cannot be conducted frequently.
@@ -1126,14 +1126,14 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 ### What factor should be considered when establishing the Sprint length?
 
-- [x] The need of the team to learn on doing work and measuring results.
+- [x] The team's need to learn by doing work and measuring results.
 - [ ] The frequency at which team formation can be changed.
-- [ ] The organization release schedule.
+- [ ] The organization's release schedule.
 - [ ] The organization has mandated similar length Sprints.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What are some disadvantages of Code Coverages as a measurement for how well a system or Product is tested? (choose best three answers)
+### What are some disadvantages of Code Coverage as a measurement for how well a system or Product is tested? (choose best three answers)
 
 - [ ] It only provides insights for programmers.
 - [x] It does not ensure that the most important or highest risk areas of the code are being exercised by the tests.
@@ -1152,14 +1152,14 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: Stakeholders can be included in Product Backlog Refinement?
+### True or False: Stakeholders can be included in Product Backlog Refinement.
 
 - [x] True.
 - [ ] False.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What are two good ways for the Developers to make a non-functional requirements visible?
+### What are two good ways for the Developers to make non-functional requirements visible?
 
 - [ ] Put them on a separate list on the Scrum board, available for all to see.
 - [x] Add them to the Product Backlog and keep the Product Owner posted on the expected effort.
@@ -1182,7 +1182,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Ensure the Scrum Team members have compatible personalities.
 - [ ] Introduce a bonus system for the top performers in the team.
 - [x] Ensure the team understands they need a Definition of Done.
-- [ ] Have the development managers for each Developers member introduce their direct reports and go over their responsibilities on the Scrum Team.
+- [ ] Have the development managers of each Developer introduce their direct reports and go over their responsibilities on the Scrum Team.
 - [x] Ask the Product Owner to discuss the Product, its vision, history, goals, and context, as well as answer questions.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -1196,12 +1196,12 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What are two responsibilities of Testers in the Developers? (choose the best two answers)
+### What are two responsibilities of Testers among the Developers? (choose the best two answers)
 
 - [ ] Verifying the work of programmers.
 - [x] Scrum has no "Tester" role.
 - [ ] Finding bugs.
-- [x] Everyone in the Developers is responsible for quality.
+- [x] All Developers are responsible for quality.
 - [ ] Tracking quality metrics.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -1210,7 +1210,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 - [ ] A few of the Developers pair program and do Test Driven Development.
 - [x] The Developers have all the skills to create a potentially releasable increment by the end of every Sprint.
-- [ ] Every member of the Developers is able to perform every task.
+- [ ] Every Developer is able to perform every task.
 - [ ] There are no conflicts within the Developers.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -1256,7 +1256,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 ### Which statement best describes the Sprint Backlog as outcome of the Sprint Planning? (choose the best answer)
 
-- [x] It is the Developers plan for the Sprint.
+- [x] It is the Developers' plan for the Sprint.
 - [ ] Every item has a designated owner.
 - [ ] It is a complete list of all work to be done in a Sprint.
 - [ ] Each task is estimated in hours.
@@ -1264,7 +1264,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### The Developers selects a set of Product Backlog Items for a Sprint Backlog with the intent to get the selected items "Done" by the end of the Sprint. Which three phrases best describe the purpose of a Definition of Done? (choose the best three answers)
+### The Developers select a set of Product Backlog Items for a Sprint Backlog with the intent to get the selected items "Done" by the end of the Sprint. Which three phrases best describe the purpose of a Definition of Done? (choose the best three answers)
 
 - [ ] It provides a template for elements that need to be included in the technical documentation.
 - [x] It guides the Developers in creating a forecast at the Sprint Planning.
@@ -1284,13 +1284,13 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### The Product Owner determines how many Product Backlog Items the Developers selects for a Sprint. (choose the best answer)
+### The Product Owner determines how many Product Backlog Items the Developers select for a Sprint. (choose the best answer)
 
 - [ ] True, but only after confirmation by the resource manager that the Team has enough capacity.
 - [ ] False, capacity and commitment are the Project Manager's responsibility.
 - [ ] False, the Scrum Master does that.
 - [ ] True.
-- [ ] True, accordingly to what was committed to the Stakeholders.
+- [ ] True, according to what was committed to the Stakeholders.
 - [x] False.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -1358,16 +1358,16 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### A Scrum Master is working with the Developers that has members in different physical locations. The Developers meets in a variety of meeting rooms and has much to do logistically (for example, set up conference calls) before the Daily Scrum. What action should the Scrum Master take? (choose the best answer)
+### A Scrum Master is working with Developers who are in different physical locations. The Developers meet in a variety of meeting rooms and have much to do logistically (for example, set up conference calls) before the Daily Scrum. What action should the Scrum Master take? (choose the best answer)
 
 - [ ] Ask the Developers to alternate who is responsible for meeting setup.
 - [ ] Set up the meeting and tell the Developers that is how it will be done.
 - [ ] Inform Management and ask them to solve it.
-- [x] Allow the Developers to self-manage and determine for itself what to do.
+- [x] Allow the Developers to self-manage and determine for themselves what to do.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Five new Scrum Teams have been created to build one Product. A few of the Developers on one of the Developers ask the Scrum Master how to coordinate their work with the other teams. What should the Scrum Master do?
+### Five new Scrum Teams have been created to build one Product. A few of the Developers on one of the teams ask the Scrum Master how to coordinate their work with the other teams. What should the Scrum Master do?
 
 - [ ] Teach the Product Owner to work with the Lead Developers on ordering Product Backlog in a way to avoid too much technical and development overlap during a Sprint.
 - [ ] Collect the Sprint tasks from the teams at the end of their Sprint Planning and merge that into a consolidated plan for the entire Sprint.
@@ -1383,7 +1383,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### In the Sprint Planning meeting, the Product Owner and the Developers were unable to reach a clear understanding about the highest order Product Backlog Items. Because of this, the Developers couldn't figure out how many Product Backlog Items it could forecast for the upcoming Sprint. They were able to agree on a Sprint Goal, however. Which of the following two actions should the Scrum Master support? (choose the best two answers)
+### In the Sprint Planning meeting, the Product Owner and the Developers were unable to reach a clear understanding about the highest order Product Backlog Items. Because of this, the Developers couldn't figure out how many Product Backlog Items they could forecast for the upcoming Sprint. They were able to agree on a Sprint Goal, however. Which of the following two actions should the Scrum Master support? (choose the best two answers)
 
 - [ ] Ask everyone to take as much time as needed to analyze the Product Backlog first, and then reconvene another Sprint Planning meeting.
 - [ ] Cancel the Sprint. Send the entire team to an advanced Scrum training and then start a new Sprint.
@@ -1393,7 +1393,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### A member of the Developers takes the Scrum Master aside to express his concerns about data security issues. What should the Scrum Master do? (choose the best answer)
+### A member of the Developers takes the Scrum Master aside to express their concerns about data security issues. What should the Scrum Master do? (choose the best answer)
 
 - [ ] Create a Product Backlog Item for security.
 - [x] Ask the person to share the issue with the team as soon as possible.
@@ -1452,7 +1452,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 - [ ] The Product Owner should provide each team with its own Product Backlog.
 - [x] The Developers pull in work in agreement with the Product Owner.
-- [ ] Each Scrum Team takes an equal numbers of items.
+- [ ] Each Scrum Team takes an equal number of items.
 - [ ] The Scrum Team with the highest velocity pulls Product Backlog Items first.
 - [ ] The Product Owner decides.
 
@@ -1463,7 +1463,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] A Software Development technique based on automated tests.
 - [ ] A predictable way to develop working, well-organized code.
 - [ ] Having Testers in the development process.
-- [x] An Increment and emergent approach to Software Design.
+- [x] An incremental and emergent approach to Software Design.
 - [ ] Creating a manual test script before writing code.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -1554,7 +1554,7 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 ### Why are automated builds important? (choose the best answer)
 
 - [ ] Without them you cannot tell if your code works.
-- [ ] You are unable to check-in code without one.
+- [ ] You are unable to check in code without one.
 - [ ] They are part of your done criteria.
 - [x] They provide rapid assurance that defects and configuration management issues have not been introduced.
 
@@ -1589,11 +1589,12 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 
 ### When many Scrum Teams are working on a single Product, what best describes the Definition of Done? (choose the best answer)
 
-- [ ] Each Scrum Team defines and uses its own. The differences are discussed and reconciled during a
-hardening Sprint.
+- [ ] Each Scrum Team defines and uses its own. The differences are discussed and reconciled during a hardening Sprint.
 - [ ] The Scrum Masters from each Scrum Team define a common Definition of Done.
 - [ ] Each Scrum Team uses its own, but must make their definition clear to all other teams so the differences are known.
-- [x] All Scrum Teams must have a Definition of Done that makes their combined Increment valuable and useful.
+- [x] All Scrum Teams must mutually define and comply with the same Definition of Done.
+
+> Updated to the 2020 Scrum Guide: "If there are multiple Scrum Teams working together on a product, they must mutually define and comply with the same Definition of Done." The old wording ("a Definition of Done that makes their combined Increment valuable and useful") came from an earlier version of the Guide.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -1677,7 +1678,7 @@ hardening Sprint.
 - [ ] The Developers create their own Sprint Backlog, reflecting all work that is required to meet the Definition of Done.
 - [ ] The Developers are collaboratively selecting their own work during the Sprint.
 - [x] The Developers invite external Stakeholders to the Sprint Planning to ask them how to turn a Product Backlog Item into an Increment via a complete and detailed Sprint Backlog.
-- [x] The Developers are working within the boundaries of their organizations functional description and nicely handing off work from analyst to Developer to Tester to integration.
+- [x] The Developers are working within the boundaries of their organization's functional description and nicely handing off work from analyst to Developer to Tester to integration.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -1806,7 +1807,7 @@ hardening Sprint.
 
 - [x] Enough so that each Product Backlog Item they select meets the Definition of Done.
 - [ ] Analysis, design, programming, testing and documentation.
-- [ ] As much as it can fit into the Sprint.
+- [ ] As much as they can fit into the Sprint.
 - [ ] All development work and at least some testing.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -1831,10 +1832,12 @@ hardening Sprint.
 
 ### Which statement best describes a Product Owner's responsibility? (choose the best answer)
 
-- [ ] Keep Stakeholders from distracting the Developers.
-- [x] Optimizing the value of the work the Scrum Team does.
+- [ ] Keeping Stakeholders from distracting the Developers.
+- [x] Maximizing the value of the work the Scrum Team does.
 - [ ] Managing the project and ensuring that the work meets the commitments to the Stakeholders.
 - [ ] Directing the Developers.
+
+> The 2020 Scrum Guide says the Product Owner is accountable for maximizing (not "optimizing") the value of the product resulting from the work of the Scrum Team.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -1845,7 +1848,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Who is responsible for monitoring the progress of work during a Sprint? Pick 1
+### Who is responsible for monitoring the progress of work during a Sprint? (choose the best answer)
 
 - [ ] Product Owner.
 - [ ] Project Manager.
@@ -1863,7 +1866,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Who can do the work to ensure the Product Backlog is refined to a state that it is useful? Pick 2
+### Who can do the work to ensure the Product Backlog is refined to a state that it is useful? (choose two)
 
 - [x] The Product Owner.
 - [ ] The Business Analyst.
@@ -1877,7 +1880,7 @@ hardening Sprint.
 - [ ] Super Creative Really Useful Method.
 - [ ] Self Organising Collaborative & Reflective Universal Method.
 - [ ] Safe Controlled Response Under Management.
-- [x] Nothing. Its not an acronym.
+- [x] Nothing. It's not an acronym.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -1890,7 +1893,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which statement best describes a cross-functional team? Pick 1
+### Which statement best describes a cross-functional team? (choose the best answer)
 
 - [ ] The team has a good mix of skills.
 - [ ] All members of the team have all the skills required to create the Product.
@@ -1898,19 +1901,19 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Bugs discovered out of Sprint should be:
+### Bugs discovered outside the Sprint should be:
 
 - [ ] Investigated and fixed immediately by the Developers.
 - [x] Reviewed with the Product Owner and added to the Product Backlog.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### When could a release to Production occur if a Scrum Team produced a Done increment multiple times each day? (select all that apply)
+### When could a release to Production occur if a Scrum Team produced a Done Increment multiple times each day? (select all that apply)
 
 - [x] Mid Sprint.
 - [x] Every Sprint.
 - [x] Multiple times per day.
-- [x] Every Day.
+- [x] Every day.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -1996,11 +1999,11 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Bugs discovered in Sprint should be:
+### Bugs discovered during the Sprint should be:
 
 - [x] Fixed immediately.
 - [ ] Ignored if not created by me.
-- [ ] Send to the Junior Developer to fix.
+- [ ] Sent to the Junior Developer to fix.
 - [ ] Added to the bug tracking repository and left for a later Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -2012,7 +2015,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which one is a Scrum Value? (pick all that apply)
+### Which are Scrum Values? (select all that apply)
 
 - [x] Focus.
 - [x] Commitment.
@@ -2022,7 +2025,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What is NOT the name of the original program in source control from which branches are taken?
+### What is NOT a name for the main line of code in source control from which branches are taken?
 
 - [ ] Mainline.
 - [x] Feature.
@@ -2031,7 +2034,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What is the Static Analysis?
+### What is Static Analysis?
 
 - [x] Analysis performed on code in a non-runtime environment.
 - [ ] Analysis performed on Software at runtime.
@@ -2040,26 +2043,26 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which one is true about Black-box testing? (pick all that apply)
+### Which statements are true about Black-box testing? (select all that apply)
 
-- [ ] Tester can see inside the component or system under test.
+- [ ] The tester can see inside the component or system under test.
 - [x] Tests that are done can be either functional or non-functional.
 - [ ] The internal structure of the item being tested is known to the Tester.
-- [x] Tester cannot see inside the component or system under test.
+- [x] The tester cannot see inside the component or system under test.
 - [x] The internal structure of the item being tested is not known to the Tester.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which expression is NOT used for KISS principle?
+### Which expression is NOT used for the KISS principle?
 
 - [ ] Keep it simple, silly.
 - [x] Keep it safe and same.
 - [ ] Keep it small and simple.
-- [ ] Keep it simple stupid.
+- [ ] Keep it simple, stupid.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What shapes can be an Architecture Spike? (pick all that apply)
+### What shapes can an Architecture Spike take? (select all that apply)
 
 - [x] A prototype which will be thrown away.
 - [ ] A comprehensive architecture implementation.
@@ -2072,12 +2075,12 @@ hardening Sprint.
 
 - [ ] Each Developer who has a special skill and works with all Scrum Teams of the organization is cross-functional.
 - [ ] The Developers should collaborate with all other functional departments of the organization.
-- [x] The Developers should have all required skills to create potentially releasable Increments without any dependency to others outside the team.
-- [ ] Each Developers member should have all required skills to create potentially releasable Increments without any dependency to others outside the team.
+- [x] The Developers should have all required skills to create potentially releasable Increments without any dependency on others outside the team.
+- [ ] Each Developer should have all required skills to create potentially releasable Increments without any dependency on others outside the team.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What is the proper reaction of the Developers in the middle of the Sprint when they found they have over committed?
+### What is the proper reaction of the Developers in the middle of the Sprint when they find they have overcommitted?
 
 - [ ] They should ask the Product Owner to cancel the Sprint.
 - [ ] They extend the Sprint duration.
@@ -2095,16 +2098,18 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which one is true?
+### Which statement about assigning work in the Sprint Backlog is true?
 
-- [ ] There is no assignment for both Sprint Backlog elements.
-- [x] The team can assign a task to a Team member with consensus.
-- [ ] The team should assign both Sprint Backlog elements.
-- [ ] The team assigns a Sprint Backlog Item to a Team member.
+- [ ] Nobody may ever be assigned to a Sprint Backlog item.
+- [x] The Developers may agree among themselves who works on a task.
+- [ ] The Scrum Master assigns every Sprint Backlog item.
+- [ ] Each Sprint Backlog item must be assigned to one Developer during Sprint Planning.
+
+> Rewritten because the original wording could not be understood ("There is no assignment for both Sprint Backlog elements"). The intended answer is kept: Developers are self-managing and decide among themselves who does what. Nobody assigns work to them.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: Through Depth of Inheritance metric, a low number for depth implies less complexity but also the possibility of less code reuse through inheritance.
+### True or False: In the Depth of Inheritance metric, a low number implies less complexity but also the possibility of less code reuse through inheritance.
 
 - [ ] False.
 - [x] True.
@@ -2129,7 +2134,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which concept has interactive attribute?
+### Which of the following is interactive?
 
 - [ ] Sketch.
 - [ ] Mockup.
@@ -2154,12 +2159,12 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which concerns are most important in the scaled Scrum? Pick 2
+### Which concerns are most important in scaled Scrum? (choose two)
 
 - [x] Minimizing or removing dependencies between teams.
 - [x] Creating an integrated releasable Increment at the end of each Sprint.
-- [ ] Having same Sprint duration for all teams.
-- [ ] Increasing all team members utilization.
+- [ ] Having the same Sprint duration for all teams.
+- [ ] Increasing all team members' utilization.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -2173,16 +2178,16 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### How much time does the Product Owner should consume for the Product Backlog Refinement?
+### How much time should the Product Owner spend on Product Backlog Refinement?
 
 - [ ] No more than 10%.
 - [ ] No more than 20%.
-- [ ] It is not the Product Owner responsibility.
+- [ ] It is not the Product Owner's responsibility.
 - [x] Any time that the Product Owner needs.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which one is a Scrum Team role? (pick all that apply)
+### Who is part of the Scrum Team? (select all that apply)
 
 - [x] The Product Owner.
 - [ ] The Project Manager.
@@ -2202,14 +2207,14 @@ hardening Sprint.
 
 ### Which is true about Refactoring?
 
-- [x] Through it internal structure of code is altered.
-- [x] Its results are improved maintainability, code readability and reduced complexity.
-- [ ] There should be special and distinct Sprints called “Refactoring Sprint” to do Refactoring with focus every a few Sprints.
-- [ ] Through it external behavior of code is altered.
+- [x] It alters the internal structure of code.
+- [x] It results in improved maintainability, better readability and reduced complexity.
+- [ ] There should be special Refactoring Sprints every few Sprints to focus on Refactoring.
+- [ ] It alters the external behavior of code.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### When the Product Owner can see the Developers work?
+### When can the Product Owner see the Developers' work?
 
 - [ ] Just at the Sprint Review.
 - [ ] Whenever the Developers are ready.
@@ -2223,20 +2228,20 @@ hardening Sprint.
 - [ ] Using chat tools to have the best communication.
 - [x] Having a Definition of Done.
 - [x] Having a common language.
-- [ ] Having a comprehensive documentation.
+- [ ] Having comprehensive documentation.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What is the ATDD?
+### What is ATDD?
 
 - [x] Using Acceptance Tests to define requirements specified by the customer and market.
-- [ ] Using advanced Integration Test to develop quality Product.
-- [ ] Using approved tests by Product Owner in TDD.
+- [ ] Using advanced Integration Tests to develop a quality Product.
+- [ ] Using tests approved by the Product Owner in TDD.
 - [ ] Using Unit Tests to define requirements specified by the customer and market.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### In Software Development, which acronym is NOT true?
+### In Software Development, which acronym is expanded incorrectly?
 
 - [ ] LOC: Lines of Code.
 - [ ] CBO: Coupling Between Objects.
@@ -2245,30 +2250,30 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Where does Smoke testing originate from?
+### Where does the term Smoke Testing come from?
 
-- [ ] Comes from a comprehensive type of hardware testing in which a device passes the test if it does not catch fire during a sample long time run.
-- [ ] Comes from a basic type of hardware testing in which a device passes the test if it does not catch fire during a sample long time run.
-- [x] Comes from a basic type of hardware testing in which a device passes the test if it does not catch fire the first time it turns on.
-- [ ] Comes from a comprehensive type of hardware testing in which a device passes the test if it does not catch fire the first time it turns on.
+- [ ] A comprehensive type of hardware testing in which a device passes if it does not catch fire during a long test run.
+- [ ] A basic type of hardware testing in which a device passes if it does not catch fire during a long test run.
+- [x] A basic type of hardware testing in which a device passes if it does not catch fire the first time it is turned on.
+- [ ] A comprehensive type of hardware testing in which a device passes if it does not catch fire the first time it is turned on.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What is the goal of the Continuous Integration?
+### What is the goal of Continuous Integration?
 
-- [ ] To publish the Product Increment on Production.
+- [ ] To publish the Product Increment to Production.
 - [ ] To penalize the Developer who breaks the build.
-- [x] To provide rapid feedback of build and test result.
+- [x] To provide rapid feedback on build and test results.
 - [ ] To find who has made the change on source control.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What kind of activity can be done in the Product Backlog Refinement?
+### What kind of activities can be done during Product Backlog Refinement?
 
 - [x] Adding detail to the items.
 - [x] Ordering.
 - [ ] Design.
-- [ ] Develop.
+- [ ] Development.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -2286,25 +2291,27 @@ hardening Sprint.
 - [ ] Removing impediments.
 - [x] Making technical decisions.
 - [ ] Resolving team internal conflicts.
-- [x] Assigning value to the Product Backlog Items.
+- [x] Sizing the Product Backlog Items.
+
+> Corrected: the original option "Assigning value to the Product Backlog Items" was marked correct, but value is the Product Owner's accountability. The Developers who will do the work are responsible for sizing the items.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which one is true about the scaled Scrum? Pick 2
+### Which two statements about scaled Scrum are true? (choose two)
 
-- [ ] The scaled Scrum does not add or change anything in Scrum framework.
+- [ ] Scaled Scrum does not add or change anything in the Scrum framework.
 - [x] It is based on the Scrum framework.
 - [x] It uses Scrum parts as its building blocks.
-- [ ] Through scaled Scrum Teams work on multiple Products.
+- [ ] In scaled Scrum, teams work on multiple Products.
 
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Which factors should be considered to determine the Sprint length? (pick all that apply)
 
-- [x] Market change speed.
-- [x] Raising complexity speed.
-- [x] Amount of the risk.
-- [x] Cost of risk.
+- [x] How quickly the market changes.
+- [x] How quickly complexity grows.
+- [x] The amount of risk.
+- [x] The cost of risk.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -2324,16 +2331,16 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### How often does the Sprint Planning should be conducted?
+### How often should Sprint Planning be held?
 
-- [ ] Once a Release.
+- [ ] Once per release.
 - [ ] Each time that the Product Owner decides.
 - [ ] In the middle of each Sprint.
 - [x] Once a Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: Creating a done and potentially releasable Increment is the purpose of each Sprint.
+### True or False: Creating a Done and potentially releasable Increment is the purpose of each Sprint.
 
 - [ ] False.
 - [x] True.
@@ -2351,31 +2358,33 @@ hardening Sprint.
 
 ### What does Code Coverage mean?
 
-- [x] The degree of a source code which is executed or exercised by a test suite.
-- [ ] The number of Unit Tests which have passed through a test suite run.
-- [ ] The amount of codes which is covered in a source control.
-- [ ] The number of Unit Tests which have failed through a test suite run.
+- [x] The degree to which the source code is executed by a test suite.
+- [ ] The number of Unit Tests that passed during a test suite run.
+- [ ] The amount of code that is stored in source control.
+- [ ] The number of Unit Tests that failed during a test suite run.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Who are responsible for monitoring the progress over the Project and Sprint?
+### Who monitors progress toward the Product Goal, and who monitors progress within the Sprint?
 
-- [x] Project Progress: the Product Owner, Sprint Progress: the Developers.
-- [ ] Project Progress: the Scrum Master, Sprint Progress: the Developers.
-- [ ] Project Progress: the Developers, Sprint Progress: the Product Owner.
-- [ ] Project Progress: the Product Owner, Sprint Progress: the Scrum Master.
+- [x] Product Goal: the Product Owner. Sprint: the Developers.
+- [ ] Product Goal: the Scrum Master. Sprint: the Developers.
+- [ ] Product Goal: the Developers. Sprint: the Product Owner.
+- [ ] Product Goal: the Product Owner. Sprint: the Scrum Master.
+
+> Reworded because Scrum has no "project". The Product Owner is accountable for the Product Goal and the Product Backlog. The Developers adapt their plan towards the Sprint Goal every day, and inspect their progress at the Daily Scrum.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which is true about Strategic Debt in Technical Debt context?
+### Which is true about Strategic Debt in the context of Technical Debt?
 
 - [x] Debt caused to gain strategic benefits (such as time to market).
 - [ ] This is typically caused by lack of awareness or knowledge.
-- [ ] Short-time gains, for instance cutting some corners to make an extra release for increased customer satisfaction.
+- [ ] Short-term gains, for instance cutting corners to make an extra release for increased customer satisfaction.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which one is a code metric? (pick all that apply)
+### Which are code metrics? (select all that apply)
 
 - [ ] Code Coverage.
 - [x] Lines of Code.
@@ -2385,7 +2394,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What are the outputs of the Sprint Planning?
+### What are the outputs of Sprint Planning?
 
 - [ ] The Increment.
 - [ ] The Release Plan.
@@ -2394,32 +2403,32 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: Dependency Inversion principle implies that entities must depend on abstractions not on concretions.
+### True or False: The Dependency Inversion Principle states that entities must depend on abstractions, not on concretions.
 
 - [ ] False.
 - [x] True.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What will happen for the undone Sprint Backlog Items at the end of the Sprint?
+### What happens to undone Sprint Backlog items at the end of the Sprint?
 
-- [ ] Extend the Sprint to finish them.
-- [ ] Move back to the bottom of the Product Backlog.
-- [x] Re-estimate and move back to the Product Backlog.
-- [ ] Directly move to the next Sprint.
+- [ ] The Sprint is extended to finish them.
+- [ ] They move to the bottom of the Product Backlog.
+- [x] They are re-estimated and moved back to the Product Backlog.
+- [ ] They move directly to the next Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What the Developers should do when the CEO assign them an unplanned work in the middle of the Sprint?
+### What should the Developers do when the CEO assigns them unplanned work in the middle of the Sprint?
 
-- [ ] Inform the Scrum Master to work with his/her.
+- [ ] Inform the Scrum Master so they can work with the CEO.
 - [ ] Reject it because they are independent.
 - [ ] Accept it because the CEO is the highest rank in the organization.
-- [x] Inform the Product Owner to work with his/her.
+- [x] Inform the Product Owner so they can work with the CEO.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### When the Developers can change their practices, tools or techniques?
+### When can the Developers change their practices, tools or techniques?
 
 - [x] Whenever needed.
 - [ ] At the end of each release.
@@ -2428,16 +2437,16 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### How many Definition of Done should be used in scaled Scrum?
+### How many Definitions of Done should be used in scaled Scrum?
 
-- [ ] They can have a separate Definition of Done for each team as long as they do not violate each other.
-- [ ] Each team should have a separated Definition of Done.
+- [ ] Each team can have a separate Definition of Done as long as they do not conflict with each other.
+- [ ] Each team should have a separate Definition of Done.
 - [x] All teams should have one Definition of Done.
-- [x] All teams can have one common Definition of Done as long as they can create a unique integrated Increment.
+- [x] All teams can have one common Definition of Done as long as they create a single integrated Increment.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which two of the followings are synonyms of TDD?
+### Which two of the following are synonyms of TDD?
 
 - [ ] Domain Driven Design.
 - [x] Red-Green-Refactor.
@@ -2446,12 +2455,12 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### When tests should be added in the development process?
+### When should tests be added in the development process?
 
 - [ ] At the end of each release.
 - [x] From the beginning of the project.
-- [ ] At the end each Sprint.
-- [ ] In special Sprints called “Test Sprint”.
+- [ ] At the end of each Sprint.
+- [ ] In special Sprints called "Test Sprints".
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -2464,9 +2473,9 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which of the followings are characteristics of a good bug report? (pick all that apply)
+### Which of the following are characteristics of a good bug report? (select all that apply)
 
-- [ ] Impacted related requirement.
+- [ ] The related requirement that is impacted.
 - [x] Version and build of the Software under test.
 - [x] The severity of the defect.
 - [x] Expected results and observed results.
@@ -2491,34 +2500,34 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: The Developers have immediately resolved a bug, which is found in the current Sprint and belongs to an Increment that has already been delivered to the market. Is it a proper behavior?
+### True or False: The Developers immediately fixed a bug that was found in the current Sprint but belongs to an Increment already delivered to the market. Is this proper behavior?
 
 - [x] False.
 - [ ] True.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Why mock objects are used in Unit Tests? Pick 3
+### Why are mock objects used in Unit Tests? (choose three)
 
 - [x] To simulate the behavior of a given object.
-- [x] To isolate system under test for controlled testing.
+- [x] To isolate the system under test for controlled testing.
 - [x] To cope with dependencies.
-- [ ] TDD can be done just by having mock objects.
+- [ ] TDD can be done with mock objects alone.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### What is the usual comparison of Product Backlog Items average size in the Product Backlog and Sprint Backlog?
+### How does the average size of Product Backlog Items in the Product Backlog usually compare with those in the Sprint Backlog?
 
-- [ ] Product Backlog Items in the Product Backlog are usually smaller than the Sprint Backlog.
-- [ ] Product Backlog Items in the Product Backlog are usually larger than the Sprint Backlog.
-- [ ] Product Backlog Items usually have the same size in both the Product Backlog and the Sprint Backlog.
+- [ ] Items in the Product Backlog are usually smaller than those in the Sprint Backlog.
+- [ ] Items in the Product Backlog are usually larger than those in the Sprint Backlog.
+- [ ] Items usually have the same size in both the Product Backlog and the Sprint Backlog.
 - [x] Such a comparison does not make sense.
 
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Which is NOT true about Efferent Coupling?
 
-- [x] Classes with high efferent will affect other classes when changes are made.
+- [x] Classes with high Efferent Coupling will affect other classes when changes are made.
 - [ ] A large Efferent Coupling can indicate that a class is unfocused and may also indicate that it is unstable since it depends on the stability of all the types to which it is coupled.
 - [ ] Classes with high Efferent Coupling will receive the effects of changes or defects in other classes.
 - [ ] It is a Code Quality metric.
@@ -2538,22 +2547,24 @@ hardening Sprint.
 
 - [ ] It is a list of selected Product Backlog Items that the Developers have committed for the Sprint.
 - [ ] It contains all Product Backlog Items and requirements that could be implemented for the project.
-- [ ] It is created one Sprint ahead the current Sprint.
+- [ ] It is created one Sprint ahead of the current Sprint.
 - [x] It is a plan for the Developers to realize the Sprint Goal.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which one is true about Definition of Done and Acceptance Criteria? (pick all that apply)
+### Which statements about the Definition of Done and Acceptance Criteria are true? (select all that apply)
 
-- [x] Acceptance Criteria should be passed for a feature in order to be called as complete and done.
-- [x] Acceptance Criteria should be passed to ensure that a feature is working as expected.
-- [x] Definition of Done should be applied to a feature in order to be called as complete.
-- [ ] There are many Acceptance Criteria in a Product.
-- [ ] There are many Definition of Done in a Product and a Scrum Team.
+- [x] Acceptance Criteria must be met for a feature to be considered complete and Done.
+- [x] Acceptance Criteria must be met to ensure that a feature works as expected.
+- [x] The Definition of Done must be met for a feature to be considered complete.
+- [ ] There is only one set of Acceptance Criteria for the whole Product.
+- [ ] There are many Definitions of Done in a Product and a Scrum Team.
+
+> Option D used to read "There are many Acceptance Criteria in a Product", which is true (each Product Backlog item can have its own) but was marked wrong. It now says what was meant: Acceptance Criteria are per item, not one set for the whole Product. There is one Definition of Done for the Increment.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which principle is included in SOLID? (pick all that apply)
+### Which principles are part of SOLID? (select all that apply)
 
 - [x] Liskov Substitution Principle.
 - [ ] Dual Interface Principle.
@@ -2563,19 +2574,19 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: In an impediment case, the Scrum Master can intervene to help the Developers to remove a member from the Developers.
+### True or False: If a Developer has become an impediment, the Scrum Master can help the Developers remove that person from the team.
 
 - [ ] False.
 - [x] True.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which one is true about the Daily Scrum? Pick 3
+### Which three statements about the Daily Scrum are true? (choose three)
 
 - [x] It is a feedback loop.
 - [ ] All Scrum Team members should participate in it.
-- [x] The Developers monitors Sprint progress toward the Sprint Goal.
-- [x] It is a 15 minutes time-box event.
+- [x] The Developers inspect progress toward the Sprint Goal.
+- [x] It is a 15-minute timeboxed event.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -2598,7 +2609,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: Interface Segregation principle implies that a client should never be forced to implement an interface that it doesn't use.
+### True or False: The Interface Segregation Principle states that a client should never be forced to implement an interface that it doesn't use.
 
 - [ ] False.
 - [x] True.
@@ -2626,20 +2637,22 @@ hardening Sprint.
 ### What should the Developers do when there is no standard contract to create a releasable Product?
 
 - [ ] Ask the Product Owner to make a Definition of Done.
-- [ ] Ask Project Manager to help them.
+- [ ] Ask the Project Manager to help them.
 - [ ] Define a list of satisfactory tests for each PBI.
-- [x] The Developers should define a Definition of Done.
+- [x] The Scrum Team should create a Definition of Done appropriate for the Product.
+
+> Corrected to the 2020 Scrum Guide: "If the Definition of Done for an increment is not an organizational standard, the Scrum Team must create a Definition of Done appropriate for the product." The whole Scrum Team creates it, not only the Developers.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: Through the Sprint Review, the Scrum Team tries to hand-off the Increment to the Customer formally.
+### True or False: Through the Sprint Review, the Scrum Team tries to hand off the Increment to the Customer formally.
 
 - [x] False.
 - [ ] True.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which Scrum Values are adhered by not building Product Backlog Items that have low business value? Pick 3
+### Which three Scrum Values does a team live by when it does not build Product Backlog Items that have low business value? (choose three)
 
 - [x] Courage.
 - [x] Respect.
@@ -2649,21 +2662,23 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which one is true about Design Patterns?
+### Which is true about Design Patterns?
 
-- [x] Is a general, reusable solution to a commonly occurring problem within a given context in Software Design.
-- [ ] Is a low-fidelity UI pattern that can be called sketch.
-- [ ] Is a list of guidelines to design better UX for customers.
-- [ ] Is a high-fidelity UI pattern that can be called prototype.
+- [x] It is a general, reusable solution to a commonly occurring problem within a given context in Software Design.
+- [ ] It is a low-fidelity UI pattern that can be called a sketch.
+- [ ] It is a list of guidelines to design better UX for customers.
+- [ ] It is a high-fidelity UI pattern that can be called a prototype.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which Scrum events can use more time rather than their time-box if there are 9 Developers (the maximum Developers size) in the Team?
+### Which Scrum events may exceed their timebox if the Scrum Team is large (for example, 10 people)?
 
 - [ ] The Daily Scrum.
 - [ ] The Sprint Retrospective.
-- [x] No one.
+- [x] None.
 - [ ] The Sprint Review.
+
+> Updated to the 2020 Scrum Guide: there is no "maximum of 9 Developers" any more, and a Scrum Team is typically 10 or fewer people. The answer is unchanged: a timebox is a maximum and no event may exceed it, whatever the team size.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -2696,12 +2711,12 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### The Definition of Done describes the work that must be completed for every Product Backlog Item before it can be deemed releasable. What should the Developers do when, during the Sprint, it finds out that a problem outside of their control blocks them from doing all this work?
+### The Definition of Done describes the work that must be completed for every Product Backlog Item before it can be deemed releasable. What should the Developers do when, during the Sprint, they find out that a problem outside of their control blocks them from doing all this work?
 
 - [ ] Cancel the Sprint.
 - [ ] Complete the work that can be done on as much scope as possible and complete the rest during the "hardening" Sprints at the end of the release.
 - [ ] Complete the work that can be done on as much scope as possible and use the Sprint Review to plan the rest with the Stakeholders.
-- [x] Immediately raise the issue to the Scrum Master as an impediment.
+- [x] Immediately raise the issue with the Scrum Master as an impediment.
 - [ ] Stop using Scrum.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -2744,7 +2759,7 @@ hardening Sprint.
 - [x] Code Coverage does not ensure that the most important or highest risk areas of the code are being exercised by tests.
 - [x] Code Coverage does not necessarily provide functional coverage.
 - [ ] Code Coverage metrics vary by development platform (e.g., .NET, Java).
-- [x] Could create incentives to write tests that simply increase Code Coverage, rather than tests that find bugs without increasing coverage.
+- [x] It could create incentives to write tests that simply increase Code Coverage, rather than tests that find bugs without increasing coverage.
 - [ ] It is too complicated to explain to Management.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -2760,11 +2775,11 @@ hardening Sprint.
 
 ### What are ways the Developers can ensure a good Application Architecture? (choose the best two answers)
 
-- [ ] The Developers don't need an architecture model in Scrum and should focus on adding functionality. The architecture will come into place without fail as the Developers adds functionality.
-- [ ] The Developers plans a Sprint 0 at the beginning of a project with the objective of developing an architecture model used during the following Sprints.
-- [x] The Developers plans some time each Sprint to discuss the architecture needed for the features planned in that Sprint.
+- [ ] The Developers don't need an architecture model in Scrum and should focus on adding functionality. The architecture will come into place without fail as the Developers add functionality.
+- [ ] The Developers plan a Sprint 0 at the beginning of a project with the objective of developing an architecture model used during the following Sprints.
+- [x] The Developers plan some time each Sprint to discuss the architecture needed for the features planned in that Sprint.
 - [ ] The Developers should assign someone to the role of Software Architect whose job it is to make sure a consistent architecture is developed.
-- [x] The Developers should have a set of guiding architecture principles that every Developers member understands and follows when writing code.
+- [x] The Developers should have a set of guiding architecture principles that every Developer understands and follows when writing code.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -2782,7 +2797,7 @@ hardening Sprint.
 - [x] Code being exercised by tests.
 - [ ] The absence of defects in code.
 - [ ] The quality of Unit Tests being written.
-- [ ] The ratio of number of tests to lines of code in the system being tested.
+- [ ] The ratio of the number of tests to lines of code in the system being tested.
 - [ ] When a feature is done.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -2818,7 +2833,7 @@ hardening Sprint.
 
 - [ ] A Developer and a Tester work together to write and test code.
 - [ ] Managers doing performance reviews by comparing one programmer's code to another's.
-- [ ] The Scrum Team is divided into several two-person Developers groups that consolidate work in a Scrum of Scrums.
+- [ ] The Scrum Team is divided into several two-person groups that consolidate work in a Scrum of Scrums.
 - [x] Two Developers writing code together, providing constant peer review.
 - [ ] Two programmers write code separately. A third programmer integrates the work.
 
@@ -2871,9 +2886,9 @@ hardening Sprint.
 
 ### When is a System's Architecture decided?
 
-- [ ] In the beginning of the project, during Sprint 0.
+- [ ] At the beginning of the project, during Sprint 0.
 - [ ] It is designed along with the vision, before the first Sprint.
-- [x] Throughout the project, as understanding emerges and the Developers learns more about the project.
+- [x] Throughout the project, as understanding emerges and the Developers learn more about the project.
 - [ ] Whenever the assigned Architect can join the Developers.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -2918,7 +2933,7 @@ hardening Sprint.
 
 ### Which of the following are benefits of Continuous Integration? (choose the best two answers)
 
-- [x] Causes team members to consider each other's work and context.
+- [x] It causes team members to consider each other's work and context.
 - [ ] It eliminates bugs completely.
 - [x] It leads to higher transparency and rapid feedback to the team.
 - [ ] The build is executed once every night and at least once each weekend.
@@ -2939,12 +2954,12 @@ hardening Sprint.
 
 - [ ] A Software Development practice that continuously integrates feedback from users into Software Design.
 - [ ] A Software Development practice used by Integration Teams to create Best Practice branching and merging strategies.
-- [ ] A Software Development practice where members of the Developers all work on the same computer to ensure a common code base.
-- [x] A Software Development practice where members of the Developers integrate and verify their work frequently, often multiple times each day, to detect integration errors as quickly as possible.
+- [ ] A Software Development practice where the Developers all work on the same computer to ensure a common code base.
+- [x] A Software Development practice where the Developers integrate and verify their work frequently, often multiple times each day, to detect integration errors as quickly as possible.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### Which of the following describe an Architecture Spike?
+### Which of the following describes an Architecture Spike?
 
 - [ ] A decision made by a Systems Architect to settle disagreement within the Developers.
 - [ ] A fundamental architectural problem found in an existing application.
@@ -2965,7 +2980,7 @@ hardening Sprint.
 ### Which statement describes Test First Development (TFD)?
 
 - [x] Designing tests before satisfying them.
-- [ ] Having the Tester in the Developers write the test plans before coding.
+- [ ] Having a Tester among the Developers write the test plans before coding.
 - [ ] Testing existing code before adding more code to it.
 - [ ] The continuous restructuring of Software to retain flexibility.
 
@@ -2974,7 +2989,7 @@ hardening Sprint.
 ### Which statements describe why automated builds are important? (choose the best three answers)
 
 - [x] They allow frequent validation of the unit of Software being worked on, ensuring it remains in a potentially shippable state.
-- [x] The build process is clearly defined and scripted, making it easy consistent and repeatable.
+- [x] The build process is clearly defined and scripted, making it easy, consistent and repeatable.
 - [ ] They eliminate the need for Build Engineers.
 - [ ] They ensure your Product remains bug free.
 - [x] They support continuous integration.
@@ -3029,7 +3044,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: Test Driven Development is a predictable way to develop working, well-organized code?
+### True or False: Test Driven Development is a predictable way to develop working, well-organized code.
 
 - [ ] True.
 - [x] False.
@@ -3040,7 +3055,7 @@ hardening Sprint.
 
 - [ ] Do all of the development work, except for specialized testing that requires additional tools and environments.
 - [ ] Complete the project within the date and cost as calculated by the Product Owner.
-- [x] Turn Product Backlog item into a valuable, useful Increment.
+- [x] Turn Product Backlog items into a valuable, useful Increment.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3084,7 +3099,7 @@ hardening Sprint.
 
 - [x] Layering makes it easier to reuse functionality.
 - [ ] Layering assigns clear responsibilities to individual Developers.
-- [x] Layering separates different logical concerns withing the system.
+- [x] Layering separates different logical concerns within the system.
 - [x] Layering increases maintainability of a system by isolating functional responsibilities.
 
 **[⬆ Back to Top](#table-of-contents)**
@@ -3102,18 +3117,20 @@ hardening Sprint.
 
 - [ ] Developers that are able to write code both in the back-end and the front-end.
 - [x] Two Developers working on the same problem, at the same computer (physically or virtually), at the same time.
-- [ ] Two persons working on the same Product Backlog item trying to get it one as soon as possible.
+- [ ] Two persons working on the same Product Backlog item trying to get it done as soon as possible.
 - [ ] A Tester and a Developer working together to ensure high quality.
 
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What are the top three benefits of a good Definition of Done? (choose the best three answers)
 
-- [x] Clear Communication of the Scrum Team's quality standards.
+- [x] Clear communication of the Scrum Team's quality standards.
 - [x] A fully valuable, useful Increment by the end of each Sprint.
-- [ ] An ongoing strategy or technique for steadily addressing Technical Debt.
-- [x] Guidance on the specific patterns to be implemented in code.
+- [x] An ongoing strategy or technique for steadily addressing Technical Debt.
+- [ ] Guidance on the specific patterns to be implemented in code.
 - [ ] A full description of all test steps.
+
+> Corrected: a good Definition of Done is an ongoing way of steadily addressing Technical Debt, because work that would create debt is not Done. It does not prescribe specific code patterns. How to build the Increment is up to the Developers.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3122,7 +3139,7 @@ hardening Sprint.
 - [ ] Tagging or labelling a particular codebase as ready for distribution.
 - [x] Creating a duplicate of existing code, isolated from the original code.
 - [ ] Releasing a specific codebase into a production environment.
-- [ ] Combining two or more branches of code into a signe codebase.
+- [ ] Combining two or more branches of code into a single codebase.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3156,14 +3173,14 @@ hardening Sprint.
 ### The timebox for a Daily Scrum is? (choose the best answer)
 
 - [x] 15 minutes.
-- [ ] 15 minutes for a 4-week sprint. For shorter Sprints it is usually shorter.
+- [ ] 15 minutes for a 4-week Sprint. For shorter Sprints it is usually shorter.
 - [ ] Two minutes per person.
 - [ ] 4 hours.
 - [ ] The same time of day every day.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### The Developers should not be interrupted during the Sprint and the Sprint Goal should remain intact. These are conditions that foster creativity, quality and productivity. Which one the following answers is FALSE?
+### The Developers should not be interrupted during the Sprint and the Sprint Goal should remain intact. These are conditions that foster creativity, quality and productivity. Which one of the following statements is FALSE?
 
 - [ ] The Developers may work with the Product Owner to add or remove work if they find themselves with more or less capacity than expected.
 - [x] The Sprint Backlog is fully formulated in the Sprint Planning event and does not change during the Sprint.
@@ -3253,7 +3270,7 @@ hardening Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### True or False: The more code a Developer writes the better.
+### True or False: The more code a Developer writes, the better.
 
 - [ ] True.
 - [x] False.
