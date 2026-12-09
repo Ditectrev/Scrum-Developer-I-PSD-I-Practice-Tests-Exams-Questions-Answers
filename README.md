@@ -1686,8 +1686,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Each Scrum Team uses its own, but must make their definition clear to all other teams so the differences are known.
 - [x] All Scrum Teams must mutually define and comply with the same Definition of Done.
 
-> Updated to the 2020 Scrum Guide: "If there are multiple Scrum Teams working together on a product, they must mutually define and comply with the same Definition of Done." The old wording ("a Definition of Done that makes their combined Increment valuable and useful") came from an earlier version of the Guide.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### During a Sprint, a Developer determines that the Scrum Team will not be able to complete the items in their forecast. Who should be present to review and adjust the Product Backlog Items selected? (choose the best answer)
@@ -1928,8 +1926,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Maximizing the value of the work the Scrum Team does.
 - [ ] Managing the project and ensuring that the work meets the commitments to the Stakeholders.
 - [ ] Directing the Developers.
-
-> The 2020 Scrum Guide says the Product Owner is accountable for maximizing (not "optimizing") the value of the product resulting from the work of the Scrum Team.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -2197,8 +2193,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The Scrum Master assigns every Sprint Backlog item.
 - [ ] Each Sprint Backlog item must be assigned to one Developer during Sprint Planning.
 
-> Rewritten because the original wording could not be understood ("There is no assignment for both Sprint Backlog elements"). The intended answer is kept: Developers are self-managing and decide among themselves who does what. Nobody assigns work to them.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: In the Depth of Inheritance metric, a low number implies less complexity but also the possibility of less code reuse through inheritance.
@@ -2385,8 +2379,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Resolving team internal conflicts.
 - [x] Sizing the Product Backlog Items.
 
-> Corrected: the original option "Assigning value to the Product Backlog Items" was marked correct, but value is the Product Owner's accountability. The Developers who will do the work are responsible for sizing the items.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Which two statements about scaled Scrum are true? (choose two)
@@ -2463,8 +2455,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Product Goal: the Scrum Master. Sprint: the Developers.
 - [ ] Product Goal: the Developers. Sprint: the Product Owner.
 - [ ] Product Goal: the Product Owner. Sprint: the Scrum Master.
-
-> Reworded because Scrum has no "project". The Product Owner is accountable for the Product Goal and the Product Backlog. The Developers adapt their plan towards the Sprint Goal every day, and inspect their progress at the Daily Scrum.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -2652,8 +2642,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] There is only one set of Acceptance Criteria for the whole Product.
 - [ ] There are many Definitions of Done in a Product and a Scrum Team.
 
-> Option D used to read "There are many Acceptance Criteria in a Product", which is true (each Product Backlog item can have its own) but was marked wrong. It now says what was meant: Acceptance Criteria are per item, not one set for the whole Product. There is one Definition of Done for the Increment.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Which principles are part of SOLID? (select all that apply)
@@ -2733,8 +2721,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Define a list of satisfactory tests for each PBI.
 - [x] The Scrum Team should create a Definition of Done appropriate for the Product.
 
-> Corrected to the 2020 Scrum Guide: "If the Definition of Done for an increment is not an organizational standard, the Scrum Team must create a Definition of Done appropriate for the product." The whole Scrum Team creates it, not only the Developers.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: Through the Sprint Review, the Scrum Team tries to hand off the Increment to the Customer formally.
@@ -2769,8 +2755,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The Sprint Retrospective.
 - [x] None.
 - [ ] The Sprint Review.
-
-> Updated to the 2020 Scrum Guide: there is no "maximum of 9 Developers" any more, and a Scrum Team is typically 10 or fewer people. The answer is unchanged: a timebox is a maximum and no event may exceed it, whatever the team size.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3222,8 +3206,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Guidance on the specific patterns to be implemented in code.
 - [ ] A full description of all test steps.
 
-> Corrected: a good Definition of Done is an ongoing way of steadily addressing Technical Debt, because work that would create debt is not Done. It does not prescribe specific code patterns. How to build the Increment is up to the Developers.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Which best describes the practice of branching code in a version control system? (choose the best answer)
@@ -3376,8 +3358,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The Definition of Done.
 - [ ] The velocity forecast.
 
-> Each artifact has a commitment: Product Backlog → Product Goal, Sprint Backlog → Sprint Goal, Increment → Definition of Done.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What is the maximum timebox of the Sprint Retrospective for a one-month Sprint? (choose the best answer)
@@ -3387,16 +3367,12 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] 4 hours.
 - [ ] 8 hours.
 
-> The Sprint Retrospective is timeboxed to a maximum of three hours for a one-month Sprint; it is usually shorter for shorter Sprints.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: The Product Owner may change the Sprint Goal during the Sprint whenever priorities change.
 
 - [ ] True.
 - [x] False.
-
-> During the Sprint no changes are made that would endanger the Sprint Goal. Scope may be clarified and renegotiated with the Product Owner as more is learned. If the Sprint Goal becomes obsolete, the Product Owner may cancel the Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3408,8 +3384,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Definition of Done.
 - [ ] Burn-down chart.
 
-> Scrum defines three artifacts: Product Backlog, Sprint Backlog and Increment. The Definition of Done is the commitment for the Increment, not an artifact of its own; burn-down charts are optional practices.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### At the Sprint Review the Scrum Team learns that a key market assumption was wrong, and the Product Owner reorders the Product Backlog. Which pillar of empiricism does the reordering represent? (choose the best answer)
@@ -3418,8 +3392,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Inspection.
 - [x] Adaptation.
 - [ ] Commitment.
-
-> Inspecting the Increment and the market revealed a deviation; changing the plan (the Product Backlog) in response is adaptation. Commitment is a Scrum Value, not a pillar.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3430,8 +3402,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Critical path planning.
 - [ ] Waterfall phase gates.
 
-> Scrum is founded on empiricism and lean thinking. Lean thinking reduces waste and focuses on the essentials.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What is the risk of inspecting artifacts that have low transparency? (choose the best answer)
@@ -3440,8 +3410,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Decisions may diminish value and increase risk, because they are based on a misleading picture.
 - [ ] The Scrum Master must approve the artifacts first.
 - [ ] Adaptation becomes unnecessary.
-
-> Decisions are only as good as the transparency of the artifacts. The Scrum Guide says inspection without transparency is misleading and wasteful.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3452,16 +3420,12 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] They make sure every Developer reports their hours.
 - [ ] They replace the need for a Definition of Done.
 
-> Each event is a formal opportunity to inspect and adapt Scrum artifacts. Holding them at the same time and place reduces complexity.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: A Scrum Team may have sub-teams, such as a dedicated testing sub-team, as long as the Scrum Master agrees.
 
 - [ ] True.
 - [x] False.
-
-> A Scrum Team is a cohesive unit with no sub-teams or hierarchies, focused on one objective at a time: the Product Goal.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3472,8 +3436,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Ask the Scrum Master to bring in a database team from outside the Scrum Team.
 - [ ] Skip migrations until the Developer is available.
 
-> Cross-functional teams have all the skills needed to create value each Sprint. Sharing knowledge removes a bottleneck and reduces risk.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Who decides which Developer works on which Sprint Backlog item? (choose the best answer)
@@ -3483,8 +3445,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The most senior Developer.
 - [x] The Developers, collectively.
 
-> Scrum Teams are self-managing: they decide internally who does what, when and how.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What is mob (ensemble) programming? (choose the best answer)
@@ -3493,8 +3453,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] The whole team works on the same thing, at the same time, at one computer, rotating who types.
 - [ ] A code review done by people outside the Scrum Team.
 - [ ] A meeting where managers assign tasks to Developers.
-
-> Mob or ensemble programming extends pair programming to the whole team. It spreads knowledge and builds in continuous review.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3506,8 +3464,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The Scrum Master.
 - [ ] The Sprint Backlog.
 
-> Multiple Scrum Teams focused on the same product share one Product Goal, one Product Backlog and one Product Owner. Each team has its own Sprint Backlog. A Scrum Master may serve several teams, but doesn't have to.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Your organization's Definition of Done is part of its standards. What must your Scrum Team do with it? (choose the best answer)
@@ -3516,8 +3472,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Follow it as a minimum, and may add stricter criteria.
 - [ ] Ignore it if the Product Owner agrees.
 - [ ] Ask the Stakeholders to approve every exception.
-
-> If the Definition of Done is part of the organization's standards, all Scrum Teams must follow it as a minimum. If it is not, the Scrum Team must create one appropriate for the product.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3528,8 +3482,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] It cannot be released or presented at the Sprint Review, and it returns to the Product Backlog for future consideration.
 - [ ] The Sprint is extended until it is Done.
 
-> Work that doesn't meet the Definition of Done is not part of the Increment. It goes back to the Product Backlog, and the Sprint length stays fixed.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### When is an Increment born? (choose the best answer)
@@ -3538,8 +3490,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] When the Product Owner accepts the work.
 - [x] The moment a Product Backlog item meets the Definition of Done.
 - [ ] When it is released to production.
-
-> The Scrum Guide says: "The moment a Product Backlog item meets the Definition of Done, an Increment is born."
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3550,8 +3500,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Multiple Increments may be created within a Sprint, and they may be delivered to stakeholders before the Sprint ends.
 - [ ] An Increment is only valuable once all Sprint Backlog items are complete.
 
-> The Sprint Review should never be considered a gate to releasing value. The sum of the Increments is presented at the Sprint Review.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Under deadline pressure, a team keeps skipping the automated tests its Definition of Done requires. What is the most likely consequence? (choose the best answer)
@@ -3560,8 +3508,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Velocity increases sustainably.
 - [x] The work is not actually Done: transparency drops and undone work and technical debt pile up.
 - [ ] The Scrum Master can approve the exception for the Sprint.
-
-> Work that doesn't meet the Definition of Done isn't part of the Increment. Calling it Done hides risk and builds up debt that slows the team later.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3572,8 +3518,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Liskov Substitution Principle.
 - [ ] Dependency Inversion Principle.
 
-> The Single Responsibility Principle keeps each class focused on one concern, which makes changes local and easier to test.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What does the Liskov Substitution Principle state? (choose the best answer)
@@ -3582,8 +3526,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Objects of a subtype must be usable wherever the base type is expected, without breaking the program's correctness.
 - [ ] High-level modules should depend on low-level modules.
 - [ ] Clients should depend on as many interfaces as possible.
-
-> If a subclass changes the behavior callers rely on (for example by throwing where the base type didn't), it violates LSP.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3594,8 +3536,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Interfaces should be closed once the first Sprint is over.
 - [ ] Classes should be either open or final, never both.
 
-> You add behavior by extending (new classes or strategies) rather than editing working code. This lowers the risk of regressions.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### When are architectural decisions made in Scrum? (choose the best answer)
@@ -3604,8 +3544,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] By an architect outside the Scrum Team, before the first Sprint.
 - [x] Continuously, by the Developers, as they learn more each Sprint.
 - [ ] Only when the Product Owner requests it.
-
-> Architecture emerges. The Developers make decisions at the last responsible moment, based on what they've learned, and keep the system able to change.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3616,8 +3554,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] An architecture review board that approves every Sprint Backlog.
 - [ ] Avoiding changes to interfaces once they are written.
 
-> A design can only emerge if it is cheap and safe to change. Tests plus refactoring make that possible.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What is the order of the Test Driven Development cycle? (choose the best answer)
@@ -3626,8 +3562,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Green, Red, Refactor.
 - [ ] Refactor, Red, Green.
 - [ ] Design, Code, Test.
-
-> Write a failing test (red), write just enough code to pass it (green), then clean up the code while keeping the tests green (refactor).
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3638,8 +3572,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Enough to reach 100% code coverage.
 - [ ] As much as fits in one commit.
 
-> Writing only enough code to pass keeps the design driven by tests. Further behavior comes with further tests.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What is the difference between a stub and a mock? (choose the best answer)
@@ -3648,8 +3580,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] A stub returns canned answers; a mock also verifies that the expected interactions happened.
 - [ ] A mock is used in production code; a stub only in tests.
 - [ ] A stub calls the real dependency; a mock does not.
-
-> Both are test doubles. Tests check state with stubs and check behavior (interactions) with mocks.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3660,8 +3590,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Plan / Do / Check / Act.
 - [ ] Setup / Teardown / Report.
 
-> BDD scenarios describe behavior in a shared language: Given a context, When an event happens, Then an outcome is expected. Tools like Cucumber or Behat run them.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What does the test pyramid recommend? (choose the best answer)
@@ -3670,8 +3598,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Many fast unit tests, fewer integration tests and only a few end-to-end tests.
 - [ ] The same number of tests at every level.
 - [ ] Only end-to-end tests, because they are closest to the user.
-
-> Lower-level tests are faster, cheaper and more precise, so they make up the base. Slower end-to-end tests cover the most important journeys.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3682,8 +3608,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Continuous Deployment only applies to mobile apps.
 - [ ] Continuous Delivery means releasing once per Sprint.
 
-> Both depend on a reliable automated pipeline. Continuous Deployment removes the final manual release decision.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What is trunk-based development? (choose the best answer)
@@ -3692,8 +3616,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Developers integrate small changes into a shared main branch at least daily.
 - [ ] Only the Scrum Master may commit to the main branch.
 - [ ] Every feature gets its own repository.
-
-> Integrating small changes frequently is the essence of Continuous Integration. It keeps merge conflicts small and feedback fast.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3704,8 +3626,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Turning off tests that fail.
 - [ ] Replacing the Definition of Done.
 
-> Toggles let teams integrate and deploy continuously, then release features when the Product Owner decides. Old toggles should be removed so they don't become technical debt.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### The main branch build has been broken since yesterday. What should the Developers do? (choose the best answer)
@@ -3714,8 +3634,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Permanently delete the failing tests.
 - [x] Make fixing the build the top priority before adding new work.
 - [ ] Wait for the build engineer to fix it.
-
-> A broken build means nobody knows whether the product works, and every new commit makes the cause harder to find. The whole team owns the build.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3726,8 +3644,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Bundling changes into one large quarterly release.
 - [ ] Applying hotfixes by hand on the production server.
 
-> Small, frequent, automated releases are easier to verify and roll back. Big-bang and manual releases bundle risk together.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### How should a Scrum Team make technical debt transparent? (choose the best answer)
@@ -3736,8 +3652,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Save it all for a hardening Sprint before the release.
 - [x] Make it visible, for example as items in the Product Backlog, so the Product Owner can weigh it against other work.
 - [ ] Don't report it, because it reflects badly on the team.
-
-> Hidden debt undermines transparency. Once it is visible, the Scrum Team can make informed trade-offs about it. Scrum has no hardening Sprints.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3748,8 +3662,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] 3.
 - [ ] 4.
 
-> Cyclomatic complexity is the number of decision points plus one. A single if/else gives two independent paths.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### A method has grown to 200 lines doing several things. Which refactoring is the most appropriate first step? (choose the best answer)
@@ -3758,8 +3670,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Inline Class.
 - [ ] Add comments explaining each block.
 - [ ] Rename the method.
-
-> Extracting cohesive blocks into well-named methods reduces the method's length and complexity. Comments only describe the problem; they don't fix it.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3770,8 +3680,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Finding out who to blame for bugs.
 - [ ] Replacing the need for automated tests.
 
-> Reviews, or continuous review through pairing, improve shared ownership and quality. They complement automated tests but don't replace them.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What does the "Boy Scout Rule" mean in software development? (choose the best answer)
@@ -3780,8 +3688,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Leave the code a little cleaner than you found it.
 - [ ] Only the most senior Developer may change core modules.
 - [ ] Write documentation before writing code.
-
-> Small, continuous improvements alongside regular work keep technical debt from building up.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3793,8 +3699,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Starting and ending every meeting on time, regardless of its outcome.
 - [ ] Reporting each Developer's progress to management.
 
-> The Scrum Master is accountable for the Scrum Team's effectiveness. They coach self-management, help the team focus on high-value Increments that meet the Definition of Done, cause impediments to be removed, and make sure the events take place, are positive and productive, and stay within their timebox. Keeping time is a means to that end, not the goal.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### How does the Scrum Master serve the Product Owner? (choose the best answer)
@@ -3803,8 +3707,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] By helping find techniques for effective Product Goal definition and Product Backlog management.
 - [ ] By approving the items the Product Owner adds to the Product Backlog.
 - [ ] By writing the Product Backlog items for the Product Owner.
-
-> The Scrum Master also helps the Scrum Team understand the need for clear, concise Product Backlog items, helps establish empirical product planning, and facilitates stakeholder collaboration. The Product Owner stays accountable for the Product Backlog.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3815,16 +3717,12 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Extend the Daily Scrum to 30 minutes.
 - [ ] Cancel the Daily Scrum until the Developers are more disciplined.
 
-> The Daily Scrum belongs to the Developers. The Scrum Master makes sure it happens and teaches the team to keep it within 15 minutes, but doesn't run it for them.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: The Scrum Master manages the Developers and decides who works on what.
 
 - [ ] True.
 - [x] False.
-
-> The Scrum Master is a true leader who serves the Scrum Team and the wider organization. Scrum Teams are self-managing: they decide internally who does what, when and how.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3834,8 +3732,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Making sure the Developers deliver every Product Backlog item on time.
 - [ ] Managing the project plan and budget, and making sure the work meets the commitments made to stakeholders.
 - [ ] Deciding how the Developers turn Product Backlog items into an Increment.
-
-> The Product Owner maximizes value, mainly through effective Product Backlog management. Scrum has no project manager; the Developers decide how to do the work.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3847,8 +3743,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Estimating the Product Backlog items on behalf of the Developers.
 - [ ] Assigning Product Backlog items to individual Developers.
 
-> The fourth part is making sure the Product Backlog is transparent, visible and understood. The people doing the work size it, which means the Developers.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### A stakeholder wants a new feature at the top of the Product Backlog. What should they do? (choose the best answer)
@@ -3858,16 +3752,12 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Ask the Developers to add it to the current Sprint.
 - [ ] Ask management to override the Product Owner's ordering.
 
-> "Those wanting to change the Product Backlog can do so by trying to convince the Product Owner." For the Product Owner to succeed, the whole organization must respect their decisions.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: The Product Owner role can be filled by a committee, as long as its members agree with each other.
 
 - [ ] True.
 - [x] False.
-
-> The Product Owner is one person, not a committee. They may represent the needs of many stakeholders in the Product Backlog.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3878,8 +3768,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] It is a release gate: Increments may only be released after the Sprint Review.
 - [ ] Stakeholders do not attend; they join the Sprint Retrospective instead.
 
-> The Sprint Review should never be considered a gate to releasing value. Stakeholders attend the Review; the Retrospective is for the Scrum Team.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Who attends the Sprint Review? (choose the best answer)
@@ -3888,8 +3776,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Only the Product Owner and management.
 - [ ] Only the Developers and the Scrum Master.
 - [ ] Everyone in the organization; attendance is mandatory.
-
-> The Scrum Team presents the results of its work to key stakeholders and they collaborate on what to do next.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3900,8 +3786,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Once Sprint Planning ends, the plan in it stays fixed for the rest of the Sprint.
 - [ ] It is a highly visible, real-time picture of the work the Developers plan to do.
 
-> The Sprint Backlog emerges during the Sprint. Only the Sprint Goal stays fixed; the plan for reaching it changes as the Developers learn.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Halfway through the Sprint, the Developers find that one selected item is much bigger than expected. What should they do? (choose the best answer)
@@ -3910,8 +3794,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Extend the Sprint until the item is done.
 - [ ] Relax the Definition of Done for that item.
 - [ ] Ask the Scrum Master to cancel the Sprint.
-
-> Scope may be clarified and renegotiated with the Product Owner as more is learned. Sprint length, quality and the Sprint Goal stay intact. Only the Product Owner can cancel a Sprint, and only if the Sprint Goal becomes obsolete.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3923,8 +3805,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The Definition of Done.
 - [ ] The Product Goal.
 
-> The Product Goal belongs to the Product Backlog, and the Definition of Done to the Increment.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Which Scrum event has a timebox that does NOT depend on the length of the Sprint? (choose the best answer)
@@ -3933,8 +3813,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Sprint Planning.
 - [ ] Sprint Review.
 - [ ] Sprint Retrospective.
-
-> The Daily Scrum is always 15 minutes. The other events have a maximum for a one-month Sprint and are usually shorter for shorter Sprints.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3947,8 +3825,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Sprint Review: 8 hours.
 - [ ] Sprint Retrospective: 4 hours.
 
-> A simple way to remember them is 8-4-3 hours plus 15 minutes. For shorter Sprints the first three are usually shorter, but the Daily Scrum is always 15 minutes.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### A Sprint Review is planned for two hours. After 70 minutes everything has been inspected and the next steps are agreed. What should happen? (choose the best answer)
@@ -3957,8 +3833,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The team uses the remaining time to start the Sprint Retrospective early, with the stakeholders.
 - [ ] The Scrum Master keeps the event going until the full two hours are used.
 - [ ] The Developers demo additional unfinished work to fill the time.
-
-> Events can end as soon as their purpose is achieved. Work that isn't Done isn't presented as part of the Increment.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3969,8 +3843,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] To answer the three standard questions.
 - [ ] To refine Product Backlog items for the next Sprint.
 
-> The Developers choose whatever structure and techniques they want; the three questions are no longer prescribed. It's also not the only time they adjust their plan.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What happens to the most helpful improvements identified in the Sprint Retrospective? (choose the best answer)
@@ -3979,8 +3851,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] At least one of them must be added to the next Sprint Backlog.
 - [ ] They must go into the Product Backlog for the Product Owner to order.
 - [ ] The Scrum Master puts them in place outside the Sprint.
-
-> Since the 2020 Scrum Guide this is optional ("may even be added"), no longer a mandatory rule.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -3992,8 +3862,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Whether the stakeholders like the new features.
 - [ ] Each Developer's personal velocity.
 
-> The Retrospective looks at how the last Sprint went, in order to increase quality and effectiveness. Stakeholder feedback on the product belongs to the Sprint Review.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Which three topics does Sprint Planning address? (choose three)
@@ -4004,16 +3872,12 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] How did the last Sprint go?
 - [ ] Which Developer works on which task for the whole Sprint?
 
-> How the last Sprint went is covered in the Retrospective. The Developers decide who does what as the Sprint goes on.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: The Scrum Team may invite other people to Sprint Planning to provide advice.
 
 - [x] True.
 - [ ] False.
-
-> The Scrum Team may invite others to Sprint Planning to give advice, for example on technical or domain questions.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4024,8 +3888,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The Developers decide together how to turn Product Backlog items into an Increment.
 - [ ] The Developers adapt their plan at the Daily Scrum.
 
-> Self-managing teams decide who does what, when and how. Fixed hand-offs between specialists point to sub-teams, which Scrum doesn't have.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Who must conform to the Definition of Done? (choose the best answer)
@@ -4035,16 +3897,12 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Whoever the Product Owner decides, item by item.
 - [ ] The Scrum Master, who signs off each item.
 
-> The Developers are required to conform to the Definition of Done. Multiple Scrum Teams on one product mutually define and comply with the same one.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: Each Increment must be usable, but it does not have to be released at the end of the Sprint.
 
 - [x] True.
 - [ ] False.
-
-> Every Increment must be usable, so it meets the Definition of Done. Releasing it is a business decision. It can also happen several times during a Sprint.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4055,16 +3913,12 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Scrum has no relationship to technical practices at all.
 - [ ] The Scrum Master decides which technical practices the team uses.
 
-> Scrum is purposefully incomplete and doesn't include technical practices. But producing a usable, Done Increment every Sprint is hard without good practices, so they strongly support Scrum. "None" is wrong: the two are closely linked even though Scrum doesn't define them.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: The Scrum framework is purposefully incomplete, and various processes, techniques and methods can be used within it.
 
 - [x] True.
 - [ ] False.
-
-> The Scrum Guide says: "The Scrum framework is purposefully incomplete, only defining the parts required to implement Scrum theory." Teams add the practices that fit their work.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4075,8 +3929,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Scrum doesn't require specific practices. It will make the cost of missing automation visible, for example when work can't reach Done each Sprint, so the team can improve.
 - [ ] Testing is not part of Scrum, so it doesn't matter.
 
-> "Scrum makes visible the relative efficacy of current management, environment, and work techniques, so that improvements can be made." There is no Sprint 0. Teams start right away and improve their practices as they go.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### In the Sprint Retrospective the team agrees to automate its deployment. In Sprint Planning, a Developer says the Scrum Guide forces them to put this improvement into the Sprint Backlog. Is that right? (choose the best answer)
@@ -4085,8 +3937,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] No. The 2020 Scrum Guide says improvements may be added to the Sprint Backlog; it's the team's decision, not a rule.
 - [ ] No, improvements may only be worked on between Sprints.
 - [ ] Yes, but only if the Product Owner approves it.
-
-> Before 2020 the Guide required at least one high-priority improvement in the Sprint Backlog. Now the most impactful improvements are "addressed as soon as possible" and "may even be added to the Sprint Backlog for the next Sprint". There is no time between Sprints.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4097,8 +3947,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Only the Product Owner has the authority to cancel a Sprint.
 - [ ] The Sprint Goal is created during Sprint Planning.
 
-> The 2020 update made the Guide less prescriptive. Besides the mandatory improvement, the three Daily Scrum questions were also removed. The other three statements are still part of Scrum.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What is the purpose of the Sprint Retrospective? (choose the best answer)
@@ -4108,8 +3956,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] To evaluate each Developer's individual performance.
 - [ ] To reorder the Product Backlog for the next Sprint.
 
-> The Scrum Team inspects how the last Sprint went (individuals, interactions, processes, tools and the Definition of Done) and identifies the most helpful changes. Inspecting the Increment with stakeholders happens in the Sprint Review.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### A test reads and writes rows in a real database. What kind of test is it most likely? (choose the best answer)
@@ -4118,8 +3964,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] An integration test, because it exercises the persistence layer together with the code.
 - [ ] A smoke test.
 - [ ] Static analysis.
-
-> Unit tests isolate a small unit of code and replace dependencies such as databases with test doubles. That keeps them fast and repeatable. Exercising the persistence layer is the classic undesirable trait in "characteristics of a unit test" questions.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4132,8 +3976,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Fragile: breaks whenever the implementation changes.
 - [ ] Full-stack: exercises UI, services and database together.
 
-> FIRST stands for Fast, Independent, Repeatable, Self-validating and Timely (written just before the code, as in TDD). Good unit tests also stay small and readable, and assert one logical concept.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Two unit tests pass when the whole suite runs, but one of them fails when it runs alone. Which desirable characteristic is missing? (choose the best answer)
@@ -4142,8 +3984,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Speed.
 - [ ] Small test code.
 - [ ] Asserting only one logical concept.
-
-> Tests must not depend on each other or on their order. Otherwise failures can't be trusted and tests can't run in parallel.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4154,8 +3994,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] It asserts several logical concepts, so a failure doesn't clearly say what broke.
 - [ ] Nothing; testing more in one test is more efficient.
 
-> Each unit test should make assertions about only one logical concept. Three focused tests give clearer feedback and are easier to maintain.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Which code metric combines several measurements, such as Cyclomatic Complexity and Lines of Code, into one score for how easy code is to maintain? (choose the best answer)
@@ -4164,8 +4002,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Code Coverage.
 - [ ] Velocity.
 - [ ] Depth of Inheritance.
-
-> The Maintainability Index is calculated from Halstead volume, Cyclomatic Complexity and Lines of Code. A higher value means easier-to-maintain code.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4176,8 +4012,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The code has too few tests.
 - [ ] The system has very few classes.
 
-> Depth of Inheritance counts how many classes a class inherits from. Deep hierarchies can increase reuse but also complexity; shallow ones are simpler but may reuse less.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What does Class Coupling measure? (choose the best answer)
@@ -4186,8 +4020,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] The number of distinct classes a class depends on, for example through parameters, fields, return types and method calls.
 - [ ] The number of tests that cover a class.
 - [ ] How many Developers have changed a class.
-
-> High coupling makes a class harder to reuse and maintain, because changes in any of its dependencies can affect it. Good designs aim for low coupling and high cohesion.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4198,8 +4030,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Every line was executed by at least one test; it doesn't tell you whether the tests check the right behavior.
 - [ ] The tests are of high quality.
 
-> Coverage shows which code is exercised by tests, nothing more. A test without meaningful assertions still adds coverage. That's why code coverage counts as a test metric, not a code quality metric.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### A function contains one `if` without an `else`. A single test runs it with the condition true. What is the coverage? (choose the best answer)
@@ -4208,8 +4038,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] 50% line coverage and 100% branch coverage.
 - [ ] 100% line and branch coverage.
 - [ ] 0% coverage, because the else branch is missing.
-
-> With the condition true, every line runs. But the "condition false" path was never taken, so only one of two branches is covered. Line coverage alone can hide untested paths.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4220,8 +4048,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The tests will run too slowly.
 - [ ] There is no risk; higher coverage always means better quality.
 
-> When a measure becomes a target, people optimize for the number (Goodhart's law). Coverage is most useful for finding untested code, not as a goal in itself.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### What is code coverage useful for? (choose two)
@@ -4230,8 +4056,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Spotting trends over time, for example coverage dropping as new code is added.
 - [ ] Proving that the software is free of defects.
 - [ ] Measuring how good the tests are.
-
-> Coverage points to gaps; it can't prove correctness or test quality. Review uncovered code, and use mutation testing or code reviews to judge the tests themselves.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4243,8 +4067,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [x] Teach the Developers to keep the Daily Scrum within the 15-minute timebox.
 - [ ] All answers apply.
 
-> The Scrum Master ensures the Daily Scrum takes place and teaches the Developers to keep it within the timebox; the Developers run it themselves. The three questions are no longer part of the 2020 Scrum Guide, and the Scrum Master doesn't run or lead the Developers' event (they may facilitate it if asked).
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### Who should make sure that every Developer does their tasks for the Sprint? (choose the best answer)
@@ -4253,8 +4075,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The Scrum Master.
 - [ ] The Product Owner.
 - [ ] The project manager.
-
-> The Sprint Backlog is the Developers' plan, and they are accountable for holding each other accountable as professionals. The Scrum Master coaches self-management but doesn't assign or check tasks; the Product Owner owns the "what", not the "how"; Scrum has no project manager. Exam variant: if "The Developers" is not among the options, pick "The Scrum Team" (it contains the Developers), not "All of the above".
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4266,8 +4086,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] The Sprint Retrospective grows longer than 4 hours.
 - [ ] The Sprint Review is no longer needed.
 
-> Mature teams build quality in and keep tightening their Definition of Done, so each Increment gets closer to truly releasable. They don't drop accountabilities, events or timeboxes: a mature team does Scrum better, not less of it. (The Retrospective is at most 3 hours for a one-month Sprint.) Earlier versions of the Scrum Guide said this explicitly; the 2020 Guide no longer does, but it remains accepted practice.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### When should the Developers ask the Product Owner for feedback on their work? (choose the best answer)
@@ -4276,8 +4094,6 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] During the Daily Scrum.
 - [ ] Only at the Sprint Review.
 - [ ] At the next Sprint Planning.
-
-> The Product Owner should be available throughout the Sprint. Early, frequent feedback stops the Developers from building the wrong thing. Waiting for a specific event, such as the Daily Scrum (an event for the Developers) or the Sprint Review, only delays it.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4288,16 +4104,12 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Running the Daily Scrum.
 - [ ] Prioritizing the Developers' work on the Sprint Backlog.
 
-> The Product Owner works with the Developers throughout the Sprint, clarifying items and trade-offs. The Developers own the Daily Scrum and the Sprint Backlog; the Product Owner orders the Product Backlog. Progress is transparent through the Sprint Backlog and the Sprint Review, not status reports.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: Documentation may be required as part of a working Increment.
 
 - [x] True.
 - [ ] False.
-
-> If the Definition of Done includes documentation (user guides, API docs, release notes, compliance documents), an item isn't Done until that documentation exists. Scrum values working software over excessive documentation, not over all documentation.
 
 **[⬆ Back to Top](#table-of-contents)**
 
@@ -4308,15 +4120,11 @@ We are so thankful for every contribution, which makes sure we can deliver top-n
 - [ ] Help define acceptance criteria for features.
 - [ ] Create a plan for testing the application.
 
-> Testing runs alongside development, or before it with test-first approaches, not as a phase after coding. Waiting until a feature is coded creates handoffs between "coders" and "testers", which cross-functional Developers avoid.
-
 **[⬆ Back to Top](#table-of-contents)**
 
 ### True or False: A Product Backlog item is complete as soon as it passes its acceptance criteria.
 
 - [ ] True.
 - [x] False.
-
-> An item is complete when it meets the Definition of Done: "The moment a Product Backlog item meets the Definition of Done, an Increment is born." Acceptance criteria are specific to one item; the Definition of Done is the shared quality standard (tests passing, integrated, reviewed, and so on). Passing the acceptance criteria is usually part of it, but not all of it.
 
 **[⬆ Back to Top](#table-of-contents)**
